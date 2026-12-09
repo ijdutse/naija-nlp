@@ -2,9 +2,11 @@ import { useMemo, useState } from 'react';
 import { ArrowRight, ArrowUpRight, BookOpen, Search } from 'lucide-react';
 import {
   DATASETS,
+  FUNDING_CALLS,
   MASTER_INDEX,
   PROJECTS,
   PUBLICATIONS,
+  REPO_FOLDERS,
   SURVEY_PROVENANCE,
   TAXONOMY,
 } from '../data/hubData';
@@ -497,33 +499,134 @@ export function HomeView({ onNavigate, onOpenContribute }: HomeViewProps) {
         </div>
       </section>
 
-      {/* Complete Hub Directory (All 10 Destinations) */}
-      <section aria-labelledby="directory-heading" className="bg-[#F7F4EE] border border-stone-200 rounded-md p-6 space-y-4">
-        <h2 id="directory-heading" className="text-lg font-serif font-medium text-stone-900">
-          Hub Directory &amp; Direct Modules
-        </h2>
-        <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 text-xs">
-          {[
-            { label: 'Research Papers', action: () => onNavigate('papers') },
-            { label: 'Datasets', action: () => onNavigate('datasets') },
-            { label: 'NLP Tools & Models', action: () => onNavigate('tools-resources', 'tools') },
-            { label: 'Linguistic Resources', action: () => onNavigate('tools-resources', 'linguistic') },
-            { label: 'Evaluation Benchmarks', action: () => onNavigate('tools-resources', 'benchmarks') },
-            { label: 'Research Ideas', action: () => onNavigate('ideas') },
-            { label: 'Tutorials', action: () => onNavigate('ecosystem', 'tutorials') },
-            { label: 'Communities & Labs', action: () => onNavigate('ecosystem', 'communities') },
-            { label: 'About & Governance', action: () => onNavigate('ecosystem', 'about') },
-            { label: 'Contribute / PR Guide', action: onOpenContribute },
-          ].map((item) => (
-            <button
-              key={item.label}
-              type="button"
-              onClick={item.action}
-              className="px-3.5 py-2.5 bg-white border border-stone-200 rounded text-left font-medium text-stone-800 hover:border-[#14532D] hover:text-[#14532D] transition-colors cursor-pointer"
+      {/* Research Funding & Grant Calls Preview */}
+      <section aria-labelledby="funding-spotlight-heading" className="space-y-5">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-stone-200 pb-4">
+          <div className="space-y-1">
+            <p className="text-xs uppercase tracking-widest text-stone-500">
+              Grants, Bids &amp; Institutional Support
+            </p>
+            <h2
+              id="funding-spotlight-heading"
+              className="text-2xl font-serif font-medium text-stone-900"
             >
-              {item.label}
-            </button>
+              Research Funding &amp; Open Calls ({FUNDING_CALLS.length} Verified Portals)
+            </h2>
+          </div>
+          <button
+            type="button"
+            onClick={() => onNavigate('ecosystem', 'funding')}
+            className="text-xs font-semibold text-[#14532D] hover:underline inline-flex items-center gap-1 cursor-pointer self-start sm:self-auto"
+          >
+            Explore all {FUNDING_CALLS.length} funding calls
+            <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+          </button>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          {FUNDING_CALLS.slice(0, 4).map((call) => (
+            <article
+              key={call.id}
+              className="bg-white border border-stone-200 rounded-md p-5 flex flex-col justify-between gap-4"
+            >
+              <div className="space-y-2">
+                <p className="text-xs font-mono text-stone-500">
+                  {call.id} · {call.eligibility_region.split('(')[0].trim()}
+                </p>
+                <h3 className="text-base font-serif font-medium text-stone-900 leading-snug">
+                  {call.name}
+                </h3>
+                <p className="text-xs text-stone-600 line-clamp-3 leading-relaxed">
+                  {call.funding_scope}
+                </p>
+              </div>
+              <a
+                href={call.portal_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-[#14532D] hover:underline"
+              >
+                Open Portal <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </a>
+            </article>
           ))}
+        </div>
+      </section>
+
+      {/* Complete Repository Folders & Direct Hub Modules */}
+      <section aria-labelledby="directory-heading" className="bg-[#F7F4EE] border border-stone-200 rounded-md p-6 space-y-5">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-stone-200 pb-4">
+          <div className="space-y-1">
+            <p className="text-xs uppercase tracking-widest text-stone-500">
+              GitHub Repository &amp; Hub Modules
+            </p>
+            <h2 id="directory-heading" className="text-xl font-serif font-medium text-stone-900">
+              Explore All Repository Folders &amp; Collections
+            </h2>
+          </div>
+          <a
+            href={SURVEY_PROVENANCE.associated_repository.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs font-semibold text-[#14532D] hover:underline inline-flex items-center gap-1"
+          >
+            Browse on GitHub ({SURVEY_PROVENANCE.associated_repository.slug})
+            <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+          </a>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          {REPO_FOLDERS.map((item) => {
+            const folderPath = item.folder.startsWith('schemas/') ? 'schemas' : item.folder.replace(/\/$/, '');
+            const githubFolderUrl = `${SURVEY_PROVENANCE.associated_repository.url}/tree/main/${folderPath}`;
+            return (
+              <div
+                key={item.folder}
+                className="bg-white border border-stone-200 rounded-md p-4 flex flex-col justify-between gap-3"
+              >
+                <div className="space-y-1.5">
+                  <div className="flex items-center justify-between gap-2 font-mono text-stone-500">
+                    <span>{item.folder}</span>
+                    <span>{item.countLabel}</span>
+                  </div>
+                  <h3 className="text-sm font-serif font-medium text-stone-900">
+                    {item.title}
+                  </h3>
+                  <p className="text-xs text-stone-600 leading-relaxed">{item.summary}</p>
+                </div>
+                <div className="flex items-center justify-between gap-2 pt-2 border-t border-stone-200/80">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate(item.route, item.subView)}
+                    className="font-semibold text-[#14532D] hover:underline cursor-pointer"
+                  >
+                    Open in Hub
+                  </button>
+                  <a
+                    href={githubFolderUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-stone-600 hover:text-stone-900 inline-flex items-center gap-0.5"
+                  >
+                    Folder <ArrowUpRight className="w-3 h-3" aria-hidden="true" />
+                  </a>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="pt-2 flex flex-wrap items-center justify-between gap-3 text-xs text-stone-600">
+          <span>
+            Ready to add a missing Nigerian language resource, dataset, tool, or funding call?
+          </span>
+          <button
+            type="button"
+            onClick={onOpenContribute}
+            className="font-semibold text-[#14532D] hover:underline cursor-pointer"
+          >
+            Open Contribution / PR Guide →
+          </button>
         </div>
       </section>
     </div>

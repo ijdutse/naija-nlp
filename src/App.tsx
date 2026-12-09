@@ -13,7 +13,7 @@ import { SURVEY_PROVENANCE } from './data/hubData';
 export function App() {
   const [route, setRoute] = useState<PrimaryRoute>('home');
   const [subView, setSubView] = useState<SubView>('tools');
-  const [ecoView, setEcoView] = useState<'communities' | 'tutorials' | 'about' | 'qa'>('communities');
+  const [ecoView, setEcoView] = useState<'communities' | 'funding' | 'tutorials' | 'about' | 'qa'>('communities');
   const [paperFilters, setPaperFilters] = useState<{
     language?: string;
     theme?: string;
@@ -34,7 +34,11 @@ export function App() {
     }
     if (
       nextRoute === 'ecosystem' &&
-      (nextSub === 'communities' || nextSub === 'tutorials' || nextSub === 'about' || nextSub === 'qa')
+      (nextSub === 'communities' ||
+        nextSub === 'funding' ||
+        nextSub === 'tutorials' ||
+        nextSub === 'about' ||
+        nextSub === 'qa')
     ) {
       setEcoView(nextSub);
     }
@@ -83,7 +87,13 @@ export function App() {
           <EcosystemView
             activeTab={ecoView}
             onChangeTab={(t) => {
-              if (t === 'communities' || t === 'tutorials' || t === 'about' || t === 'qa') {
+              if (
+                t === 'communities' ||
+                t === 'funding' ||
+                t === 'tutorials' ||
+                t === 'about' ||
+                t === 'qa'
+              ) {
                 setEcoView(t);
               }
             }}

@@ -1,0 +1,217 @@
+[
+  {
+    "id": "fund-001",
+    "name": "Lacuna Fund — Language Datasets RFP",
+    "funder_or_consortium": "Lacuna Fund (Meridian Institute & Global Partner Consortium)",
+    "call_type": "competitive_grant_portal",
+    "eligibility_region": "Low- and Middle-Income Countries (Sub-Saharan Africa priority)",
+    "eligible_applicants": "Non-profits, universities/research institutions, social enterprises, or consortia headquartered in or partnered substantially within data collection regions",
+    "thematic_focus": [
+      "Low-resource language text corpora",
+      "Automatic Speech Recognition (ASR) & speech datasets",
+      "Machine translation & conversational AI data",
+      "Dataset maintenance & open licensing"
+    ],
+    "funding_scope": "Competitive multi-month dataset creation, labeling, and maintenance grants (check active RFP ceiling on portal)",
+    "call_cadence_and_status": "active_portal_periodic_cycles",
+    "portal_url": "https://lacunafund.org/apply/",
+    "secondary_url": "https://lacunafund.org/datasets/language/",
+    "related_project_themes": [
+      "Foundational NLP",
+      "Speech recognition and synthesis",
+      "Machine translation",
+      "Cultural and dialectal representation",
+      "Language preservation"
+    ],
+    "deadline_note": "Rotating domain RFPs; verify whether a Language RFP window is currently open on the official Apply portal.",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "fund-002",
+    "name": "IDRC Artificial Intelligence for Development (AI4D) Funding Calls",
+    "funder_or_consortium": "International Development Research Centre (IDRC), UK FCDO & Sida",
+    "call_type": "competitive_grant_portal",
+    "eligibility_region": "Africa & Global South",
+    "eligible_applicants": "Public universities, multidisciplinary African AI labs, research networks, and PhD/early-career scholars (varies by call)",
+    "thematic_focus": [
+      "AI4D African Languages Lab & low-resource NLP capacity",
+      "Multidisciplinary university AI research labs",
+      "Responsible AI governance & bias mitigation",
+      "PhD & early-career researcher scholarships"
+    ],
+    "funding_scope": "Institutional lab grants, collaborative research awards, and African scholar fellowships",
+    "call_cadence_and_status": "active_portal_periodic_cycles",
+    "portal_url": "https://idrc-crdi.ca/en/funding",
+    "secondary_url": "https://idrc-crdi.ca/en/initiative/artificial-intelligence-development-ai4d",
+    "related_project_themes": [
+      "Foundational NLP",
+      "Multilingual AI and LLMs",
+      "AI safety and trustworthy AI",
+      "AI governance and responsible language technologies",
+      "Healthcare and domain-specific NLP"
+    ],
+    "deadline_note": "IDRC publishes active open funding opportunities centrally; confirm current AI4D call dates on idrc-crdi.ca/en/funding.",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "fund-003",
+    "name": "LINGUA Africa Open Call",
+    "funder_or_consortium": "Masakhane African Languages Hub, Gates Foundation, Microsoft AI for Good Lab & Google.org",
+    "call_type": "open_call_program",
+    "eligibility_region": "Pan-African (including Nigerian language teams)",
+    "eligible_applicants": "African NLP researchers, community language collectives, universities, non-profits, and civic tech teams",
+    "thematic_focus": [
+      "Track 1: Open text, speech & multimodal language data creation",
+      "Track 2: Localized model, tool & benchmark development",
+      "Track 3: Sectoral applications in health, agriculture & education"
+    ],
+    "funding_scope": "Up to $250,000 (cash grants + cloud compute credits) or compute-only tracks depending on project scale",
+    "call_cadence_and_status": "completed_cycle_check_next_round",
+    "portal_url": "https://www.masakhane.io/",
+    "secondary_url": "https://www.ai4d-collaborative.org/",
+    "related_project_themes": [
+      "Foundational NLP",
+      "Multilingual AI and LLMs",
+      "Speech recognition and synthesis",
+      "Educational applications",
+      "Healthcare and domain-specific NLP"
+    ],
+    "deadline_note": "First cycle closed in mid-2026 (26 grantees announced at Deep Learning Indaba); monitor Masakhane for subsequent calls.",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "fund-004",
+    "name": "TETFund National Research Fund (NRF)",
+    "funder_or_consortium": "Tertiary Education Trust Fund (Federal Government of Nigeria)",
+    "call_type": "national_research_fund",
+    "eligibility_region": "Nigeria",
+    "eligible_applicants": "Principal Investigators in Nigerian public universities, polytechnics, and colleges of education (may co-investigate with private institutions & industry)",
+    "thematic_focus": [
+      "SETI: ICT, AI, software engineering, health & agricultural tech",
+      "Humanities & Social Sciences: Nigerian languages, education & national integration",
+      "Cross-Cutting: Digital inclusion, governance & applied research"
+    ],
+    "funding_scope": "Multi-million Naira competitive national grants awarded in two stages (Concept Note followed by Full Proposal defense)",
+    "call_cadence_and_status": "recurring_national_cycle",
+    "portal_url": "https://nrf.tetfund.gov.ng/",
+    "secondary_url": "https://tetfund.gov.ng/",
+    "related_project_themes": [
+      "Foundational NLP",
+      "Language preservation",
+      "Educational applications",
+      "Healthcare and domain-specific NLP",
+      "Cultural and dialectal representation"
+    ],
+    "deadline_note": "Annual/periodic national concept-note windows; verify active NRF cycle open/close dates on nrf.tetfund.gov.ng.",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "fund-005",
+    "name": "NCAIR & NITDA AI Fund and National AI Innovation Challenge",
+    "funder_or_consortium": "National Centre for Artificial Intelligence and Robotics (NCAIR), NITDA & Partner Programs (including Google)",
+    "call_type": "innovation_challenge",
+    "eligibility_region": "Nigeria",
+    "eligible_applicants": "Nigerian university research teams, early-stage startups, postgraduate innovators, and local AI builders",
+    "thematic_focus": [
+      "Applications built on N-ATLaS (Yorùbá, Hausa, Igbo & Nigerian-accented English LLM)",
+      "Voice-first local language interfaces & public-service NLP",
+      "Applied AI in agriculture, healthcare, education & financial inclusion"
+    ],
+    "funding_scope": "Startup AI Fund awards (up to ₦10M per selected startup under the ₦100M NCAIR-Google fund) plus challenge prizes & compute/mentorship",
+    "call_cadence_and_status": "active_portal_periodic_cycles",
+    "portal_url": "https://ncair.nitda.gov.ng/",
+    "secondary_url": "https://nitda.gov.ng/",
+    "related_project_themes": [
+      "Multilingual AI and LLMs",
+      "Speech recognition and synthesis",
+      "Generative AI and linguistic change",
+      "Educational applications",
+      "Healthcare and domain-specific NLP"
+    ],
+    "deadline_note": "Check ncair.nitda.gov.ng for current cohort windows, N-ATLaS challenge briefs, and startup AI Fund eligibility.",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "fund-006",
+    "name": "Grand Challenges Africa & SFA Foundation AI Grants",
+    "funder_or_consortium": "Science for Africa Foundation (SFA Foundation), Gates Foundation & Patrick J. McGovern Foundation",
+    "call_type": "competitive_grant_portal",
+    "eligibility_region": "Africa",
+    "eligible_applicants": "African researchers, academic health centers, non-profits, and local innovators developing context-aware AI tools",
+    "thematic_focus": [
+      "Catalyzing equitable AI & LLM-enabled tools for global health in LMICs",
+      "Local language clinical triage, maternal health & epidemiology NLP",
+      "African AI policy, ethics & data governance (SPEAR)"
+    ],
+    "funding_scope": "Seed grants (typically up to $100,000 over 12 months) and transition-to-scale awards",
+    "call_cadence_and_status": "active_portal_periodic_cycles",
+    "portal_url": "https://scienceforafrica.foundation/",
+    "secondary_url": "https://gcgh.grandchallenges.org/",
+    "related_project_themes": [
+      "Healthcare and domain-specific NLP",
+      "AI safety and trustworthy AI",
+      "AI governance and responsible language technologies",
+      "Speech recognition and synthesis"
+    ],
+    "deadline_note": "Verify current Grand Challenges and SFA Foundation open calls directly on scienceforafrica.foundation and gcgh.grandchallenges.org.",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "fund-007",
+    "name": "Mozilla Technology Fund (MTF) & Open-Source AI Grants",
+    "funder_or_consortium": "Mozilla Foundation",
+    "call_type": "competitive_grant_portal",
+    "eligibility_region": "Global (open to African & Nigerian open-source teams)",
+    "eligible_applicants": "Open-source technologists, academic labs, civil society groups, and community builders releasing under open licences",
+    "thematic_focus": [
+      "Bias auditing, transparency & trustworthy AI tooling",
+      "Human-scale / resource-efficient open-source language models",
+      "Community-governed datasets & public-interest technology"
+    ],
+    "funding_scope": "Non-equity prototype and cohort grants (historically $50,000 prototype tiers up to larger cohort awards) with technical mentorship",
+    "call_cadence_and_status": "active_portal_periodic_cycles",
+    "portal_url": "https://foundation.mozilla.org/en/what-we-fund/awards/mozilla-technology-fund-mtf/",
+    "secondary_url": "https://foundation.mozilla.org/en/what-we-fund/",
+    "related_project_themes": [
+      "AI safety and trustworthy AI",
+      "AI governance and responsible language technologies",
+      "Generative AI and linguistic change",
+      "Foundational NLP"
+    ],
+    "deadline_note": "Rotates annual thematic cohorts; confirm active cohort theme and open submission dates on Mozilla's What We Fund portal.",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "fund-008",
+    "name": "Deep Learning Indaba Travel Grants, Financial Aid & IndabaX",
+    "funder_or_consortium": "Deep Learning Indaba & Country Chapters (including IndabaX Nigeria)",
+    "call_type": "travel_and_community_grant",
+    "eligibility_region": "Pan-African (including Nigerian students & researchers)",
+    "eligible_applicants": "Undergraduate, MSc, PhD students, and researchers across Africa presenting work or attending training",
+    "thematic_focus": [
+      "Conference travel, accommodation & registration waivers",
+      "AfricaNLP & African low-resource language hackathons/challenges",
+      "IndabaX Nigeria regional workshops & student participation support"
+    ],
+    "funding_scope": "Full or partial travel, lodging, and registration scholarships plus hackathon/challenge prizes",
+    "call_cadence_and_status": "annual_application_window",
+    "portal_url": "https://deeplearningindaba.com/",
+    "secondary_url": "https://sites.google.com/view/africanlp2025/homep",
+    "related_project_themes": [
+      "Foundational NLP",
+      "Multilingual AI and LLMs",
+      "Machine translation",
+      "Cultural and dialectal representation"
+    ],
+    "deadline_note": "Opens annually ahead of the main Deep Learning Indaba and local IndabaX Nigeria dates; verify dates on deeplearningindaba.com.",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  }
+]

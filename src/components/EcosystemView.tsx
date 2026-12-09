@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import {
   COMMUNITIES,
   DOCUMENTATION_FILES,
+  FUNDING_CALLS,
   INITIATIVES,
   QA_REPORT,
   SUBMISSION_QUEUE,
@@ -12,7 +13,7 @@ import {
 import { SubView } from './Header';
 
 interface EcosystemViewProps {
-  activeTab: 'communities' | 'tutorials' | 'about' | 'qa';
+  activeTab: 'communities' | 'funding' | 'tutorials' | 'about' | 'qa';
   onChangeTab: (tab: SubView) => void;
   onOpenContribute: () => void;
 }
@@ -23,8 +24,17 @@ export function EcosystemView({
   onOpenContribute,
 }: EcosystemViewProps) {
   const [selectedDocPath, setSelectedDocPath] = useState(DOCUMENTATION_FILES[0].path);
+  const [fundingRegionFilter, setFundingRegionFilter] = useState<'all' | 'nigeria' | 'africa' | 'global'>('all');
   const currentDoc =
     DOCUMENTATION_FILES.find((d) => d.path === selectedDocPath) ?? DOCUMENTATION_FILES[0];
+
+  const filteredFundingCalls = FUNDING_CALLS.filter((call) => {
+    const reg = call.eligibility_region.toLowerCase();
+    if (fundingRegionFilter === 'nigeria') return reg.includes('nigeria') || reg.includes('pan-african') || reg.includes('africa');
+    if (fundingRegionFilter === 'africa') return reg.includes('africa') || reg.includes('lmic');
+    if (fundingRegionFilter === 'global') return reg.includes('global');
+    return true;
+  });
 
   return (
     <section aria-labelledby="ecosystem-title" className="space-y-8">
@@ -52,6 +62,7 @@ export function EcosystemView({
         >
           {[
             { id: 'communities' as SubView, label: 'Communities & Labs' },
+            { id: 'funding' as SubView, label: 'Funding & Bids' },
             { id: 'tutorials' as SubView, label: 'Tutorials' },
             { id: 'about' as SubView, label: 'About & Docs' },
             { id: 'qa' as SubView, label: 'QA & Verification' },
@@ -143,6 +154,123 @@ export function EcosystemView({
                 </article>
               ))}
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* Research Funding, Grants & Bids Calls */}
+      {activeTab === 'funding' && (
+        <div className="space-y-6">
+          <div className="bg-[#F7F4EE] border border-stone-200 rounded-md p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div className="space-y-1 max-w-2xl">
+              <p className="text-xs font-mono text-stone-500">
+                initiatives/funding-calls.json · Verified {FUNDING_CALLS.length} portals
+              </p>
+              <h2 className="text-xl font-serif font-medium text-stone-900">
+                Research Funding, Grants &amp; Open Calls
+              </h2>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                Real Nigerian, pan-African, and open-source grant portals supporting low-resource
+                dataset creation, NLP tooling, and applied AI. Always verify active submission dates
+                directly on the official funder portal.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-1.5 text-xs">
+              {[
+                { id: 'all' as const, label: 'All Portals' },
+                { id: 'nigeria' as const, label: 'Nigeria Eligible' },
+                { id: 'africa' as const, label: 'Africa / LMIC' },
+                { id: 'global' as const, label: 'Global Open-Source' },
+              ].map((flt) => (
+                <button
+                  key={flt.id}
+                  type="button"
+                  onClick={() => setFundingRegionFilter(flt.id)}
+                  className={`px-3 py-1.5 rounded border text-xs font-medium cursor-pointer transition-colors ${
+                    fundingRegionFilter === flt.id
+                      ? 'bg-[#14532D] text-[#FBF9F5] border-[#14532D]'
+                      : 'bg-white text-stone-700 border-stone-200 hover:border-stone-400'
+                  }`}
+                >
+                  {flt.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {filteredFundingCalls.map((call) => (
+              <article
+                key={call.id}
+                className="bg-white border border-stone-200 rounded-md p-6 flex flex-col justify-between gap-5"
+              >
+                <div className="space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-stone-500">
+                    <span>
+                      {call.id} · {call.call_type.replace(/_/g, ' ')}
+                    </span>
+                    <span className="text-[#14532D] font-semibold">
+                      {call.call_cadence_and_status.replace(/_/g, ' ')}
+                    </span>
+                  </div>
+                  <div className="space-y-1">
+                    <h3 className="text-lg font-serif font-medium text-stone-900 leading-snug">
+                      {call.name}
+                    </h3>
+                    <p className="text-xs font-medium text-stone-600">
+                      {call.funder_or_consortium} · {call.eligibility_region}
+                    </p>
+                  </div>
+
+                  <dl className="space-y-2 text-xs text-stone-600 pt-1">
+                    <div>
+                      <dt className="font-semibold text-stone-800 inline">Eligible Applicants: </dt>
+                      <dd className="inline">{call.eligible_applicants}</dd>
+                    </div>
+                    <div>
+                      <dt className="font-semibold text-stone-800 inline">Funding Scope: </dt>
+                      <dd className="inline">{call.funding_scope}</dd>
+                    </div>
+                  </dl>
+
+                  <div className="space-y-1 pt-1">
+                    <p className="text-xs font-semibold text-stone-800">Thematic Focus</p>
+                    <ul className="list-disc list-inside text-xs text-stone-600 space-y-0.5">
+                      {call.thematic_focus.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <p className="p-3 bg-[#F7F4EE] border border-stone-200 rounded text-xs text-stone-600">
+                    <span className="font-semibold text-stone-800">Call Status Note: </span>
+                    {call.deadline_note}
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-4 pt-2 border-t border-stone-200 text-xs">
+                  <a
+                    href={call.portal_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-semibold text-[#14532D] hover:underline"
+                  >
+                    Official Application Portal <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                  {call.secondary_url && (
+                    <a
+                      href={call.secondary_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 font-medium text-stone-700 hover:text-stone-900 hover:underline"
+                    >
+                      Program Overview <ArrowUpRight className="w-3.5 h-3.5" />
+                    </a>
+                  )}
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       )}

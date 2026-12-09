@@ -11,7 +11,7 @@ Every entity uses an immutable prefix ID:
 - `model-XXX`: Pretrained models
 - `ling-XXX`: Linguistic resources
 - `bench-XXX`: Evaluation benchmarks
-- `comm-XXX` / `init-XXX`: Communities and initiatives
+- `comm-XXX` / `init-XXX` / `fund-XXX`: Communities, initiatives, and research funding calls
 - `proj-XXX`: Research project proposals
 
 ## Generated Indexes (`metadata/`)

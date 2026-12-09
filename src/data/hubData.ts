@@ -6,6 +6,7 @@ import linguisticResourcesJson from '../../linguistic-resources/linguistic-resou
 import benchmarksJson from '../../benchmarks/benchmarks.json';
 import communitiesJson from '../../communities/communities.json';
 import initiativesJson from '../../initiatives/initiatives.json';
+import fundingCallsJson from '../../initiatives/funding-calls.json';
 import tutorialsJson from '../../tutorials/tutorials.json';
 import projectsJson from '../../projects/projects.json';
 import masterIndexJson from '../../metadata/master-index.json';
@@ -159,6 +160,29 @@ export interface CommunityRecord {
   last_checked: string;
 }
 
+export interface FundingCallRecord {
+  id: string;
+  name: string;
+  funder_or_consortium: string;
+  call_type:
+    | 'competitive_grant_portal'
+    | 'open_call_program'
+    | 'national_research_fund'
+    | 'innovation_challenge'
+    | 'travel_and_community_grant';
+  eligibility_region: string;
+  eligible_applicants: string;
+  thematic_focus: string[];
+  funding_scope: string;
+  call_cadence_and_status: string;
+  portal_url: string;
+  secondary_url: string | null;
+  related_project_themes: string[];
+  deadline_note: string;
+  verification_status: string;
+  last_checked: string;
+}
+
 export interface TutorialRecord {
   id: string;
   title: string;
@@ -211,6 +235,7 @@ export const LINGUISTIC_RESOURCES = linguisticResourcesJson as LinguisticResourc
 export const BENCHMARKS = benchmarksJson as BenchmarkRecord[];
 export const COMMUNITIES = communitiesJson as CommunityRecord[];
 export const INITIATIVES = initiativesJson as CommunityRecord[];
+export const FUNDING_CALLS = fundingCallsJson as FundingCallRecord[];
 export const TUTORIALS = tutorialsJson as TutorialRecord[];
 export const PROJECTS = projectsJson as ProjectIdeaRecord[];
 export const MASTER_INDEX = masterIndexJson;
@@ -226,6 +251,124 @@ export const DOCUMENTATION_FILES = [
   { path: 'documentation/VALIDATION_AND_QA.md', label: 'Validation & QA Rules', content: qaDocRaw },
   { path: 'documentation/ROADMAP.md', label: 'Development Roadmap', content: roadmapDocRaw },
   { path: 'LICENSE.md', label: 'MIT License', content: licenseRaw },
+];
+
+export interface RepoFolderDescriptor {
+  folder: string;
+  title: string;
+  summary: string;
+  primaryFile: string;
+  countLabel: string;
+  route: 'papers' | 'datasets' | 'tools-resources' | 'ideas' | 'ecosystem';
+  subView?: 'tools' | 'models' | 'linguistic' | 'benchmarks' | 'communities' | 'funding' | 'tutorials' | 'about' | 'qa';
+}
+
+export const REPO_FOLDERS: RepoFolderDescriptor[] = [
+  {
+    folder: 'papers/',
+    title: 'Research Publications',
+    summary: '314 ACM survey citations + unique repo papers with DOI, themes & gaps.',
+    primaryFile: 'papers/papers.json',
+    countLabel: `${papersJson.length} records`,
+    route: 'papers',
+  },
+  {
+    folder: 'datasets/',
+    title: 'Datasets & Corpora',
+    summary: 'Survey Tables 1–6 corpora with availability, licence & IAA quality checks.',
+    primaryFile: 'datasets/datasets.json',
+    countLabel: `${datasetsJson.length} records`,
+    route: 'datasets',
+  },
+  {
+    folder: 'tools/',
+    title: 'NLP Tools & Frameworks',
+    summary: 'Executable software, annotation frameworks, APIs & methodologies.',
+    primaryFile: 'tools/tools.json',
+    countLabel: `${toolsJson.length} records`,
+    route: 'tools-resources',
+    subView: 'tools',
+  },
+  {
+    folder: 'models/',
+    title: 'Pretrained Models',
+    summary: 'AfriBERTa, MasakhaNER XLM-R, NLLB-200, M2M-100, OkwuGbé & ADR.',
+    primaryFile: 'models/models.json',
+    countLabel: `${modelsJson.length} models`,
+    route: 'tools-resources',
+    subView: 'models',
+  },
+  {
+    folder: 'linguistic-resources/',
+    title: 'Linguistic Resources',
+    summary: 'Dictionaries, WordNets, sentiment lexicons, grammars & oral archives.',
+    primaryFile: 'linguistic-resources/linguistic-resources.json',
+    countLabel: `${linguisticResourcesJson.length} resources`,
+    route: 'tools-resources',
+    subView: 'linguistic',
+  },
+  {
+    folder: 'benchmarks/',
+    title: 'Evaluation Benchmarks',
+    summary: 'IrokoBench, MasakhaNER, MasakhaNEWS, NaijaRC, CIRAL & AfroBench.',
+    primaryFile: 'benchmarks/benchmarks.json',
+    countLabel: `${benchmarksJson.length} suites`,
+    route: 'tools-resources',
+    subView: 'benchmarks',
+  },
+  {
+    folder: 'projects/',
+    title: 'Research Project Ideas',
+    summary: 'UG, MSc, PhD, Academic & Industry proposals linked to datasets & tools.',
+    primaryFile: 'projects/projects.json',
+    countLabel: `${projectsJson.length} proposals`,
+    route: 'ideas',
+  },
+  {
+    folder: 'initiatives/',
+    title: 'Funding Calls & Initiatives',
+    summary: 'Real grant portals (Lacuna, TETFund NRF, IDRC AI4D, LINGUA) & workshops.',
+    primaryFile: 'initiatives/funding-calls.json',
+    countLabel: `${fundingCallsJson.length} grants · ${initiativesJson.length} initiatives`,
+    route: 'ecosystem',
+    subView: 'funding',
+  },
+  {
+    folder: 'communities/',
+    title: 'Communities & Labs',
+    summary: 'Masakhane, HausaNLP, Niger-Volta LTI, AfriHate & university groups.',
+    primaryFile: 'communities/communities.json',
+    countLabel: `${communitiesJson.length} groups`,
+    route: 'ecosystem',
+    subView: 'communities',
+  },
+  {
+    folder: 'tutorials/',
+    title: 'Tutorials & Starter Guides',
+    summary: 'Hands-on African NLP collections, Transformers & Python starter guides.',
+    primaryFile: 'tutorials/tutorials.json',
+    countLabel: `${tutorialsJson.length} guides`,
+    route: 'ecosystem',
+    subView: 'tutorials',
+  },
+  {
+    folder: 'metadata/',
+    title: 'Taxonomy, Indexes & QA',
+    summary: 'Auto-generated language, theme & project maps plus qa-report.json.',
+    primaryFile: 'metadata/master-index.json',
+    countLabel: '9 metadata files',
+    route: 'ecosystem',
+    subView: 'qa',
+  },
+  {
+    folder: 'schemas/ & documentation/',
+    title: 'Schemas, Governance & CI',
+    summary: 'JSON Schemas, architecture docs, roadmap & automated repo validator.',
+    primaryFile: 'documentation/ARCHITECTURE.md',
+    countLabel: '6 schemas · 4 docs',
+    route: 'ecosystem',
+    subView: 'about',
+  },
 ];
 
 // Fast lookup maps for resolving project-to-resource links

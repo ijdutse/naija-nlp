@@ -12,6 +12,7 @@ export type SubView =
   | 'linguistic'
   | 'benchmarks'
   | 'communities'
+  | 'funding'
   | 'tutorials'
   | 'about'
   | 'qa';

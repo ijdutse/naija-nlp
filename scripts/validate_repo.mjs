@@ -38,6 +38,7 @@ const linguisticResources = readJson('linguistic-resources/linguistic-resources.
 const benchmarks = readJson('benchmarks/benchmarks.json');
 const communities = readJson('communities/communities.json');
 const initiatives = readJson('initiatives/initiatives.json');
+const fundingCalls = readJson('initiatives/funding-calls.json');
 const tutorials = readJson('tutorials/tutorials.json');
 const projects = readJson('projects/projects.json');
 const submissionQueue = readJson('metadata/submission-queue.json');
@@ -59,6 +60,7 @@ const collections = [
   ['benchmarks', benchmarks, ['id', 'name', 'description', 'languages', 'tasks']],
   ['communities', communities, ['id', 'name', 'entity_type', 'description']],
   ['initiatives', initiatives, ['id', 'name', 'entity_type', 'description']],
+  ['funding-calls', fundingCalls, ['id', 'name', 'funder_or_consortium', 'call_type', 'eligibility_region', 'portal_url']],
   ['tutorials', tutorials, ['id', 'title', 'category', 'url']],
   ['projects', projects, ['id', 'title', 'theme', 'level', 'target_languages', 'gap_certainty', 'linked_resources']],
 ];
@@ -101,7 +103,7 @@ for (const [colName, items, requiredFields] of collections) {
       }
     }
 
-    for (const urlField of ['publisher_url', 'open_access_url', 'download_url', 'repository_url', 'documentation_url', 'model_url', 'url', 'website']) {
+    for (const urlField of ['publisher_url', 'open_access_url', 'download_url', 'repository_url', 'documentation_url', 'model_url', 'url', 'website', 'portal_url', 'secondary_url']) {
       if (item[urlField] && !isValidUrl(item[urlField])) {
         malformedOrPlaceholderUrls.push({
           collection: colName,
@@ -163,6 +165,7 @@ const masterIndex = {
     benchmarks: benchmarks.length,
     communities: communities.length,
     initiatives: initiatives.length,
+    funding_calls: fundingCalls.length,
     tutorials: tutorials.length,
     research_projects: projects.length,
     pending_review_submissions: submissionQueue.filter((s) => s.review_status === 'pending_review').length,
@@ -176,6 +179,7 @@ const masterIndex = {
     benchmarks: 'benchmarks/benchmarks.json',
     communities: 'communities/communities.json',
     initiatives: 'initiatives/initiatives.json',
+    funding_calls: 'initiatives/funding-calls.json',
     tutorials: 'tutorials/tutorials.json',
     projects: 'projects/projects.json',
   },

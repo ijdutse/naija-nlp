@@ -3,6 +3,7 @@ import { ArrowUpRight, Search, X } from 'lucide-react';
 import {
   BENCH_BY_ID,
   DATASET_BY_ID,
+  FUNDING_CALLS,
   LING_BY_ID,
   PAPER_BY_ID,
   PROJECTS,
@@ -452,6 +453,33 @@ export function ResearchIdeasView({ initialQuery }: ResearchIdeasViewProps) {
                     </div>
                   </div>
                 )}
+
+                {(() => {
+                  const matchingGrants = FUNDING_CALLS.filter((g) =>
+                    g.related_project_themes.includes(activeProject.theme)
+                  );
+                  if (matchingGrants.length === 0) return null;
+                  return (
+                    <div className="pt-3 border-t border-stone-200/80 text-xs space-y-1.5">
+                      <p className="font-semibold text-stone-800">
+                        Relevant Research Funding &amp; Grant Portals
+                      </p>
+                      <div className="flex flex-wrap gap-x-4 gap-y-1.5">
+                        {matchingGrants.map((grant) => (
+                          <a
+                            key={grant.id}
+                            href={grant.portal_url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-[#14532D] hover:underline inline-flex items-center gap-1"
+                          >
+                            {grant.name} <ArrowUpRight className="w-3 h-3" />
+                          </a>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })()}
               </div>
             </article>
           )}
