@@ -296,22 +296,26 @@ export function ContributeModal({ isOpen, onClose }: ContributeModalProps) {
           </pre>
         </div>
 
-        <div className="pt-2 border-t border-stone-200 flex items-center justify-between text-xs">
+        <div className="pt-2 border-t border-stone-200 flex flex-wrap items-center justify-between gap-3 text-xs">
           <a
-            href={`${SURVEY_PROVENANCE.associated_repository.url}/issues/new/choose`}
+            href={`${SURVEY_PROVENANCE.associated_repository.url}/issues/new?title=${encodeURIComponent(
+              `[${kind.toUpperCase()}] ${title.trim() || 'New Resource Submission'}`
+            )}&body=${encodeURIComponent(
+              `### Resource Submission (${kind})\n\nSubmitted via NaijaNLP Hub contributor form:\n\n\`\`\`json\n${jsonPayload}\n\`\`\`\n\n- [ ] URL / DOI verified directly\n- [ ] \`npm run validate\` checked`
+            )}`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 font-semibold text-[#14532D] hover:underline"
           >
-            Open GitHub Issue Templates <ExternalLink className="w-3.5 h-3.5" />
+            Submit via Pre-filled GitHub Issue <ExternalLink className="w-3.5 h-3.5" />
           </a>
           <a
-            href={SURVEY_PROVENANCE.associated_repository.url}
+            href={`${SURVEY_PROVENANCE.associated_repository.url}/issues/new/choose`}
             target="_blank"
             rel="noopener noreferrer"
             className="text-stone-600 hover:text-stone-900"
           >
-            View Repository
+            All Issue Templates
           </a>
         </div>
       </div>

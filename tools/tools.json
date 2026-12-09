@@ -269,7 +269,7 @@
     "id": "tool-015",
     "name": "spaCy / NLTK / Hugging Face Transformers (Foundational Stack)",
     "resource_category": "framework",
-    "description": "Core open-source NLP libraries and visualization ecosystems (including TextBlob and Matplotlib) listed in tutorials/getting-started.md for practical NaijaNLP prototyping.",
+    "description": "Core open-source NLP libraries and visualization ecosystems (including TextBlob and Matplotlib) documented in tutorials/tutorials.json for practical NaijaNLP prototyping.",
     "supported_languages": ["Multilingual / Cross-lingual"],
     "supported_tasks": ["Text classification", "Named entity recognition", "Language modelling"],
     "implementation_language": "Python",

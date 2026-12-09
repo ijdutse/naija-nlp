@@ -8,6 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "tsc --noEmit",
     "validate": "node scripts/validate_repo.mjs",
+    "check-links": "node scripts/check_links.mjs",
+    "enrich-papers": "node scripts/enrich_papers.mjs",
     "preview": "vite preview --host 0.0.0.0 --port 3000"
   },
   "dependencies": {

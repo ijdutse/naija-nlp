@@ -23,13 +23,13 @@
   },
   {
     "id": "tut-003",
-    "title": "Fine-Tuning BERT for Text Classification",
+    "title": "Transformers Sequence Classification Guide",
     "category": "Foundational NLP Tutorials",
-    "url": "https://towardsdatascience.com/fine-tuning-bert-for-text-classification-...",
-    "description": "Step-by-step sequence classification tutorial (listed in tutorials/getting-started.md; note truncated placeholder URL in original repo).",
+    "url": "https://huggingface.co/docs/transformers/tasks/sequence_classification",
+    "description": "Step-by-step guide to fine-tuning Transformer encoders (BERT, RoBERTa, AfriBERTa) for text classification.",
     "target_audience": "MSc / Practitioners",
     "source_origin": "github_repo",
-    "verification_status": "partially_verified",
+    "verification_status": "verified",
     "last_checked": "2026-12-08"
   },
   {

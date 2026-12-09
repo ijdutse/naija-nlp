@@ -33,15 +33,15 @@
       "slug": "ijdutse/naija-nlp",
       "url": "https://github.com/ijdutse/naija-nlp",
       "license": "MIT",
-      "files_inspected": [
+      "initial_files_consolidated": [
         "README.md",
         "CONTRIBUTING.md",
         "LICENSE.md",
-        "papers/research-papers.md",
+        "papers/research-papers.md (consolidated into papers/papers.json)",
         "datasets/README.md",
-        "datasets/multilingual-datasets.md",
-        "tools/nlp-tools.md",
-        "tutorials/getting-started.md",
+        "datasets/multilingual-datasets.md (empty stub removed)",
+        "tools/nlp-tools.md (empty stub removed)",
+        "tutorials/getting-started.md (consolidated into tutorials/tutorials.json)",
         "updates/latest-updates.md"
       ]
     },

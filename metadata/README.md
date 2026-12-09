@@ -16,6 +16,7 @@ Machine-readable taxonomy, survey provenance records, controlled review queue, a
 | [`category-index.json`](./category-index.json) | Breakdown by publication type, tool category, dataset availability & project level | `npm run validate` |
 | [`project-resource-map.json`](./project-resource-map.json) | Verified ID links from `proj-XXX` proposals to papers, datasets, tools & benchmarks | `npm run validate` |
 | [`qa-report.json`](./qa-report.json) | Automated integrity audit (duplicates, URL syntax checks, verification stats) | `npm run validate` |
+| [`link-health-report.json`](./link-health-report.json) | Live HTTP status audit across datasets, tools, models, tutorials & funding portals | `npm run check-links` |
 | [`taxonomy.json`](./taxonomy.json) | 9-dimensional NaijaNLP taxonomy (Languages incl. open slots, Tasks, Modalities, Licences, Maturity) | Curated |
 | [`survey-provenance.json`](./survey-provenance.json) | Exact version records for ACM `10.1145/3872745` and `arXiv:2502.19784v3` | Curated |
 | [`submission-queue.json`](./submission-queue.json) | Controlled staging queue for unverified community & automated discovery leads | Curated |

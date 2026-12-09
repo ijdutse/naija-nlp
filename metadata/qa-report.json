@@ -4,14 +4,7 @@
   "errors": [],
   "warnings_count": 0,
   "duplicates_detected": [],
-  "malformed_or_placeholder_urls": [
-    {
-      "collection": "tutorials",
-      "id": "tut-003",
-      "field": "url",
-      "url": "https://towardsdatascience.com/fine-tuning-bert-for-text-classification-..."
-    }
-  ],
+  "malformed_or_placeholder_urls": [],
   "broken_dataset_links_documented": [
     {
       "id": "ds-007",
@@ -20,8 +13,8 @@
   ],
   "verification_breakdown": {
     "papers": {
-      "verified": 85,
-      "partially_verified": 232,
+      "verified": 138,
+      "partially_verified": 179,
       "unverified": 0
     },
     "datasets": {

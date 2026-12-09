@@ -11,14 +11,13 @@ Structured catalog of **317 publications** covering Nigerian low-resource NLP, a
 | File | Purpose |
 | :--- | :--- |
 | [`papers.json`](./papers.json) | Canonical machine-validated catalog (`317` entries, schema [`../schemas/publication.schema.json`](../schemas/publication.schema.json)) |
-| [`research-papers.md`](./research-papers.md) | Legacy curated Markdown reference list preserved from `ijdutse/naija-nlp` |
 
 ---
 
 ## Collection Overview & Theme Distribution
 
 - **Total Catalogued Publications**: `317` (`314` explicitly cited in the ACM survey; `3` unique repository additions)
-- **Verification Breakdown**: `86` verified with live DOI or publisher/open-access URL · `231` partially verified with bibliographic records (pending open-access/DOI enrichment)
+- **Verification Breakdown**: `138` verified with live DOI or publisher/open-access URL (`93` with verified abstracts) · `179` partially verified with bibliographic records (pending open-access/DOI enrichment)
 
 | Research Theme | Publication Count |
 | :--- | :---: |

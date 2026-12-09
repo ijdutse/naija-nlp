@@ -11,7 +11,6 @@ Structured catalog of **80 datasets and linguistic corpora** for Nigerian low-re
 | File | Purpose |
 | :--- | :--- |
 | [`datasets.json`](./datasets.json) | Canonical dataset registry (`80` datasets, schema [`../schemas/dataset.schema.json`](../schemas/dataset.schema.json)) |
-| [`multilingual-datasets.md`](./multilingual-datasets.md) | Curated multilingual dataset notes from the original repository |
 
 ---
 

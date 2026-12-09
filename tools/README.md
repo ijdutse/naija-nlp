@@ -11,7 +11,6 @@ Structured catalog of **15 computational tools, software packages, frameworks, a
 | File | Purpose |
 | :--- | :--- |
 | [`tools.json`](./tools.json) | Canonical catalog of executable software, pretrained tools, frameworks, and conceptual methodologies |
-| [`nlp-tools.md`](./nlp-tools.md) | Legacy Markdown tools overview preserved from `ijdutse/naija-nlp` |
 
 ---
 

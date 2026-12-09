@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowUpRight, ChevronLeft, ChevronRight, Search, X } from 'lucide-react';
+import { ArrowUpRight, Check, ChevronLeft, ChevronRight, Copy, Download, Search, X } from 'lucide-react';
 import { PUBLICATIONS, PublicationRecord, TAXONOMY } from '../data/hubData';
 
 interface PapersViewProps {
@@ -7,6 +7,40 @@ interface PapersViewProps {
 }
 
 const PAGE_SIZE = 25;
+
+function buildBibtex(p: PublicationRecord): string {
+  const entryType =
+    p.publication_type === 'journal_article'
+      ? 'article'
+      : p.publication_type === 'thesis'
+      ? 'phdthesis'
+      : p.publication_type === 'preprint'
+      ? 'misc'
+      : 'inproceedings';
+
+  const firstAuthorToken = (p.authors || 'author')
+    .split(',')[0]
+    .trim()
+    .split(/\s+/)
+    .pop()
+    ?.toLowerCase()
+    .replace(/[^a-z0-9]/g, '') || 'naijanlp';
+  const citeKey = `${firstAuthorToken}${p.year || p.year_label.replace(/[^0-9]/g, '') || 'nd'}_${p.id.replace('-', '')}`;
+
+  const lines = [`@${entryType}{${citeKey},`];
+  lines.push(`  title     = {${p.title}},`);
+  lines.push(`  author    = {${p.authors}},`);
+  if (p.year_label) lines.push(`  year      = {${p.year_label}},`);
+  if (p.venue && !p.venue.startsWith('Requires')) {
+    const venueField = entryType === 'article' ? 'journal' : entryType === 'phdthesis' ? 'school' : 'booktitle';
+    lines.push(`  ${venueField.padEnd(9)} = {${p.venue}},`);
+  }
+  if (p.doi) lines.push(`  doi       = {${p.doi}},`);
+  const bestUrl = p.open_access_url || p.publisher_url;
+  if (bestUrl) lines.push(`  url       = {${bestUrl}},`);
+  lines.push('}');
+  return lines.join('\n');
+}
 
 export function PapersView({ initialFilters }: PapersViewProps) {
   const [searchQuery, setSearchQuery] = useState(initialFilters?.query ?? '');
@@ -17,6 +51,7 @@ export function PapersView({ initialFilters }: PapersViewProps) {
   const [onlyVerifiedLinks, setOnlyVerifiedLinks] = useState(false);
   const [page, setPage] = useState(1);
   const [activePaper, setActivePaper] = useState<PublicationRecord | null>(null);
+  const [copiedBib, setCopiedBib] = useState(false);
 
   useEffect(() => {
     if (initialFilters?.language) setSelectedLang(initialFilters.language);
@@ -414,7 +449,11 @@ export function PapersView({ initialFilters }: PapersViewProps) {
               </div>
               <div className="py-2.5 grid grid-cols-3 gap-4">
                 <dt className="text-stone-500">Abstract</dt>
-                <dd className="col-span-2 text-stone-600 italic">
+                <dd
+                  className={`col-span-2 leading-relaxed ${
+                    activePaper.abstract ? 'text-stone-700' : 'text-stone-500 italic'
+                  }`}
+                >
                   {activePaper.abstract || activePaper.abstract_status}
                 </dd>
               </div>
@@ -425,6 +464,51 @@ export function PapersView({ initialFilters }: PapersViewProps) {
                 </dd>
               </div>
             </dl>
+
+            <div className="space-y-2">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-medium text-stone-700">BibTeX Citation</span>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      try {
+                        await navigator.clipboard.writeText(buildBibtex(activePaper));
+                        setCopiedBib(true);
+                        setTimeout(() => setCopiedBib(false), 1800);
+                      } catch {
+                        setCopiedBib(false);
+                      }
+                    }}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium text-stone-800 bg-[#F3EFE7] border border-stone-200 rounded hover:bg-stone-200/80 cursor-pointer"
+                  >
+                    {copiedBib ? <Check className="w-3.5 h-3.5 text-[#14532D]" /> : <Copy className="w-3.5 h-3.5" />}
+                    {copiedBib ? 'Copied BibTeX' : 'Copy BibTeX'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const blob = new Blob([buildBibtex(activePaper) + '\n'], {
+                        type: 'application/x-bibtex;charset=utf-8',
+                      });
+                      const url = URL.createObjectURL(blob);
+                      const a = document.createElement('a');
+                      a.href = url;
+                      a.download = `${activePaper.id}.bib`;
+                      a.click();
+                      URL.revokeObjectURL(url);
+                    }}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium text-stone-800 bg-white border border-stone-200 rounded hover:border-stone-400 cursor-pointer"
+                  >
+                    <Download className="w-3.5 h-3.5" />
+                    Download .bib
+                  </button>
+                </div>
+              </div>
+              <pre className="p-3 bg-[#F7F4EE] border border-stone-200 rounded text-[11px] font-mono text-stone-700 overflow-x-auto leading-relaxed">
+                {buildBibtex(activePaper)}
+              </pre>
+            </div>
 
             <div className="flex flex-wrap gap-3 pt-2">
               {activePaper.publisher_url && (

@@ -37,7 +37,7 @@ Directory of workshops, language technology programs, shared tasks, and **real, 
 | ID | Type | Name | Portal |
 | :--- | :--- | :--- | :--- |
 | `init-001` | Language Tech Initiative | **African Languages Technology Initiative (Alt-i)** | *Survey §4.2.1–4.2.2* |
-| `init-002` | Workshop Series | **AfricaNLP Workshops (ICLR / ACL)** | [AfricaNLP](https://sites.google.com/view/africanlp2025/homep) |
+| `init-002` | Workshop Series | **AfricaNLP Workshops (ICLR / ACL)** | [AfricaNLP](https://sites.google.com/view/africanlp2025/home) |
 | `init-003` | Funding Collaborative | **AI for Development (AI4D) Funders Collaborative** | [ai4d-collaborative.org](https://www.ai4d-collaborative.org/) |
 | `init-004` | Language Tech Initiative | **AI4D African Languages Lab (IDRC)** | [IDRC Project](https://idrc-crdi.ca/en/what-we-do/projects-we-support/project/ai4d-african-languages-lab#:~:text=Specifically%2C%20the%20language%20lab%20seeks,training%20and%20mentorship%20programs%3B%20and) |
 | `init-005` | Funding Collaborative | **Lacuna Fund (Language Datasets)** | [lacunafund.org/datasets/language](https://lacunafund.org/datasets/language/) |

@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-12-09",
+  "total_urls_checked": 115,
+  "reachable_2xx_3xx": 108,
+  "bot_protected_403_429": 0,
+  "unreachable_or_404_count": 7,
+  "unreachable_or_404": [
+    {
+      "collection": "datasets",
+      "id": "ds-062",
+      "label": "SentiLeye (( Ogunleye et al., 2023 ))",
+      "field": "download_url",
+      "url": "https://www.kaggle.com/batoog/datasets",
+      "status": 404,
+      "ok": false
+    },
+    {
+      "collection": "tools",
+      "id": "tool-006",
+      "label": "Yorùbá ADR (Attentive Seq2Seq Diacritic Restoration)",
+      "field": "repository_url",
+      "url": "https://github.com/Niger-Volta-LTI/yoruba-adr",
+      "status": 0,
+      "ok": false,
+      "error": "TypeError"
+    },
+    {
+      "collection": "tools",
+      "id": "tool-010",
+      "label": "YorubaTwi-Embedding",
+      "field": "documentation_url",
+      "url": "https://github.com/ajesujoba/YorubaTwi-Embedding",
+      "status": 0,
+      "ok": false,
+      "error": "TypeError"
+    },
+    {
+      "collection": "tools",
+      "id": "tool-012",
+      "label": "Hausa-NMT & HausaSeq2Seq",
+      "field": "repository_url",
+      "url": "https://github.com/WalePhenomenon/Hausa-NMT",
+      "status": 0,
+      "ok": false,
+      "error": "TypeError"
+    },
+    {
+      "collection": "models",
+      "id": "model-003",
+      "label": "NLLB-200 (No Language Left Behind)",
+      "field": "model_url",
+      "url": "https://github.com/facebookresearch/fairseq/tree/nllb",
+      "status": 0,
+      "ok": false,
+      "error": "TypeError"
+    },
+    {
+      "collection": "models",
+      "id": "model-005",
+      "label": "YorubaTwi-Embedding",
+      "field": "model_url",
+      "url": "https://github.com/ajesujoba/YorubaTwi-Embedding",
+      "status": 0,
+      "ok": false,
+      "error": "TypeError"
+    },
+    {
+      "collection": "models",
+      "id": "model-004",
+      "label": "M2M-100",
+      "field": "model_url",
+      "url": "https://github.com/pytorch/fairseq/tree/master/examples/m2m_100",
+      "status": 0,
+      "ok": false,
+      "error": "TypeError"
+    }
+  ]
+}

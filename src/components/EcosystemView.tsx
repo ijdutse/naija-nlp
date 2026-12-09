@@ -436,11 +436,17 @@ export function EcosystemView({
                   <p className="font-semibold text-stone-900">
                     Truncated / Placeholder URLs Flagged by Validator
                   </p>
-                  {QA_REPORT.malformed_or_placeholder_urls.map((u) => (
-                    <p key={u.id} className="text-stone-600 font-mono break-all">
-                      {u.collection}:{u.id} ({u.field}) → {u.url}
+                  {QA_REPORT.malformed_or_placeholder_urls.length === 0 ? (
+                    <p className="text-[#14532D] font-mono">
+                      None detected (0 truncated or placeholder URLs across all catalogs).
                     </p>
-                  ))}
+                  ) : (
+                    QA_REPORT.malformed_or_placeholder_urls.map((u) => (
+                      <p key={u.id} className="text-stone-600 font-mono break-all">
+                        {u.collection}:{u.id} ({u.field}) → {u.url}
+                      </p>
+                    ))
+                  )}
                 </div>
               </div>
             </div>

@@ -241,7 +241,27 @@ export const PROJECTS = projectsJson as ProjectIdeaRecord[];
 export const MASTER_INDEX = masterIndexJson;
 export const TAXONOMY = taxonomyJson;
 export const SURVEY_PROVENANCE = provenanceJson.survey;
-export const QA_REPORT = qaReportJson;
+export interface QaReportRecord {
+  generated_at: string;
+  status: string;
+  errors: string[];
+  warnings_count: number;
+  duplicates_detected: Array<{ type: string; id?: string; collection?: string }>;
+  malformed_or_placeholder_urls: Array<{
+    collection: string;
+    id: string;
+    field: string;
+    url: string;
+  }>;
+  broken_dataset_links_documented: Array<{ id: string; name: string }>;
+  verification_breakdown: {
+    papers: { verified: number; partially_verified: number; unverified: number };
+    datasets: { verified: number; partially_verified: number; unverified: number };
+  };
+  missing_field_summary: Record<string, number>;
+}
+
+export const QA_REPORT = qaReportJson as QaReportRecord;
 export const SUBMISSION_QUEUE = submissionQueueJson;
 
 export const DOCUMENTATION_FILES = [

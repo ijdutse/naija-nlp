@@ -36,7 +36,7 @@
     "availability": "Publicly downloadable",
     "url": "https://drive.google.com/file/d/1OttyNIkxyfFYrWoIF2L_41J4TTR4KRcg/view?usp=sharing",
     "license": "Open academic data (Data in Brief)",
-    "provenance": "Survey Table 1 footnote b & GitHub papers/research-papers.md",
+    "provenance": "Survey Table 1 footnote b & initial repository catalog (consolidated into papers/papers.json)",
     "associated_publication_ids": ["pub-193"],
     "verification_status": "verified",
     "last_checked": "2026-12-08"

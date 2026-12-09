@@ -14,8 +14,8 @@
 
 | Hub Section | Folder & Guide | Structured Catalog | Verified Count |
 | :--- | :--- | :--- | :--- |
-| **Research Publications** | [`papers/README.md`](papers/README.md) · [`research-papers.md`](papers/research-papers.md) | [`papers/papers.json`](papers/papers.json) | **317** publications (`314` survey refs + repo entries) |
-| **Datasets & Corpora** | [`datasets/README.md`](datasets/README.md) · [`multilingual-datasets.md`](datasets/multilingual-datasets.md) | [`datasets/datasets.json`](datasets/datasets.json) | **80** datasets (`41` public · `38` upon request · `1` broken documented) |
+| **Research Publications** | [`papers/README.md`](papers/README.md) | [`papers/papers.json`](papers/papers.json) | **317** publications (`314` survey refs + repo entries) |
+| **Datasets & Corpora** | [`datasets/README.md`](datasets/README.md) | [`datasets/datasets.json`](datasets/datasets.json) | **80** datasets (`41` public · `38` upon request · `1` broken documented) |
 | **NLP Tools & Frameworks** | [`tools/README.md`](tools/README.md) | [`tools/tools.json`](tools/tools.json) | **15** tools, packages, APIs & methodologies |
 | **Pretrained Models** | [`models/README.md`](models/README.md) | [`models/models.json`](models/models.json) | **7** pretrained models & embeddings |
 | **Linguistic Resources** | [`linguistic-resources/README.md`](linguistic-resources/README.md) | [`linguistic-resources/linguistic-resources.json`](linguistic-resources/linguistic-resources.json) | **18** dictionaries, lexicons, grammars & oral archives |
@@ -24,7 +24,7 @@
 | **Research Funding & Bids** | [`initiatives/README.md`](initiatives/README.md) | [`initiatives/funding-calls.json`](initiatives/funding-calls.json) | **8** verified grant portals & open calls |
 | **Workshops & Initiatives** | [`initiatives/README.md`](initiatives/README.md) | [`initiatives/initiatives.json`](initiatives/initiatives.json) | **8** workshops, shared tasks & labs |
 | **Communities & Labs** | [`communities/README.md`](communities/README.md) | [`communities/communities.json`](communities/communities.json) | **7** research collectives & open-source hubs |
-| **Tutorials & Starter Guides** | [`tutorials/README.md`](tutorials/README.md) · [`getting-started.md`](tutorials/getting-started.md) | [`tutorials/tutorials.json`](tutorials/tutorials.json) | **7** structured guides & tutorials |
+| **Tutorials & Starter Guides** | [`tutorials/README.md`](tutorials/README.md) | [`tutorials/tutorials.json`](tutorials/tutorials.json) | **7** structured guides & tutorials |
 | **Taxonomy, Indexes & QA** | [`metadata/README.md`](metadata/README.md) | [`metadata/master-index.json`](metadata/master-index.json) | **9** generated indexes, provenance & review queue |
 | **JSON Schemas** | [`schemas/README.md`](schemas/README.md) | [`schemas/`](schemas/) | **6** formal schema definitions |
 | **Architecture & Governance** | [`documentation/README.md`](documentation/README.md) | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Architecture, QA provenance, roadmap & MIT licence |

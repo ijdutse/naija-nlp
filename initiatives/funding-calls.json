@@ -43,7 +43,7 @@
     "funding_scope": "Institutional lab grants, collaborative research awards, and African scholar fellowships",
     "call_cadence_and_status": "active_portal_periodic_cycles",
     "portal_url": "https://idrc-crdi.ca/en/funding",
-    "secondary_url": "https://idrc-crdi.ca/en/initiative/artificial-intelligence-development-ai4d",
+    "secondary_url": "https://idrc-crdi.ca/en/what-we-do/projects-we-support/project/ai4d-african-languages-lab",
     "related_project_themes": [
       "Foundational NLP",
       "Multilingual AI and LLMs",
@@ -203,7 +203,7 @@
     "funding_scope": "Full or partial travel, lodging, and registration scholarships plus hackathon/challenge prizes",
     "call_cadence_and_status": "annual_application_window",
     "portal_url": "https://deeplearningindaba.com/",
-    "secondary_url": "https://sites.google.com/view/africanlp2025/homep",
+    "secondary_url": "https://sites.google.com/view/africanlp2025/home",
     "related_project_themes": [
       "Foundational NLP",
       "Multilingual AI and LLMs",

@@ -15,7 +15,7 @@
     "name": "AfricaNLP Workshops (ICLR / ACL)",
     "entity_type": "workshop_or_conference",
     "description": "Annual flagship workshop series (including AfricanNLP 2025: Multilingual and Multicultural-aware LLMs) fostering dialogue and shared tasks on African low-resource NLP.",
-    "website": "https://sites.google.com/view/africanlp2025/homep",
+    "website": "https://sites.google.com/view/africanlp2025/home",
     "participation_info": "Open call for papers, posters, and shared-task participation co-located with ICLR/ACL.",
     "source_origin": "github_repo",
     "verification_status": "verified",
