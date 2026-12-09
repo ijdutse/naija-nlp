@@ -1,0 +1,50 @@
+{
+  "survey": {
+    "title": "NaijaNLP: A Survey of Nigerian Low-Resource Languages",
+    "author": "Isa Inuwa-Dutse",
+    "author_orcid": "https://orcid.org/0000-0001-9930-8117",
+    "affiliation": "Department of Computer Science, University of Huddersfield, United Kingdom",
+    "versions_examined": [
+      {
+        "version_label": "Final Published Version (ACM Computing Surveys)",
+        "doi": "10.1145/3872745",
+        "publisher": "Association for Computing Machinery (ACM)",
+        "journal": "ACM Computing Surveys",
+        "published_online": "2026-12-01",
+        "publisher_url": "https://dl.acm.org/doi/10.1145/3872745",
+        "crossref_reference_count": 314,
+        "notes": "Bibliographic metadata and all 314 reference records retrieved via Crossref API (10.1145/3872745) on 2026-12-08."
+      },
+      {
+        "version_label": "arXiv Preprint v3 (Corresponding Full Text & Tables)",
+        "arxiv_id": "2502.19784v3",
+        "submitted_v1": "2025-02-27",
+        "last_revised_v3": "2026-09-24",
+        "open_access_pdf": "https://arxiv.org/pdf/2502.19784",
+        "html_url": "https://arxiv.org/html/2502.19784v3",
+        "bibliography_count": 314,
+        "reviewed_studies_count": 293,
+        "novel_resource_studies_percentage": 27.6,
+        "resource_tables_summary_count": 81,
+        "notes": "Full text, Tables 1-9, footnote URLs, and 314 bibliography entries examined directly from arXiv HTML v3."
+      }
+    ],
+    "associated_repository": {
+      "slug": "ijdutse/naija-nlp",
+      "url": "https://github.com/ijdutse/naija-nlp",
+      "license": "MIT",
+      "files_inspected": [
+        "README.md",
+        "CONTRIBUTING.md",
+        "LICENSE.md",
+        "papers/research-papers.md",
+        "datasets/README.md",
+        "datasets/multilingual-datasets.md",
+        "tools/nlp-tools.md",
+        "tutorials/getting-started.md",
+        "updates/latest-updates.md"
+      ]
+    },
+    "last_verified_date": "2026-12-08"
+  }
+}

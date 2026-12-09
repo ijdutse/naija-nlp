@@ -1,0 +1,82 @@
+[
+  {
+    "id": "bench-001",
+    "name": "IrokoBench",
+    "description": "Human-translated African language benchmark covering Natural Language Inference, Mathematical reasoning, and Question Answering across 17 African languages including Hausa, Igbo, and Yorùbá.",
+    "languages": ["Hausa", "Igbo", "Yorùbá", "Multilingual / Cross-lingual"],
+    "tasks": ["Question answering", "Generative AI and LLMs", "Multilingual and cross-lingual NLP"],
+    "url": "https://github.com/masakhane-io/masakhane-nlu",
+    "associated_publication_id": "pub-034",
+    "associated_dataset_id": "ds-070"
+  },
+  {
+    "id": "bench-002",
+    "name": "MasakhaNER",
+    "description": "Human-annotated Named Entity Recognition benchmark across 10 African languages including Hausa, Igbo, Yorùbá, and Nigerian Pidgin.",
+    "languages": ["Hausa", "Igbo", "Yorùbá", "Nigerian Pidgin"],
+    "tasks": ["Named entity recognition"],
+    "url": "https://huggingface.co/Davlan/xlm-roberta-large-masakhaner",
+    "associated_publication_id": "pub-031",
+    "associated_dataset_id": "ds-063"
+  },
+  {
+    "id": "bench-003",
+    "name": "MasakhaNEWS",
+    "description": "News topic classification benchmark for 16 African languages including Hausa, Igbo, and Yorùbá.",
+    "languages": ["Hausa", "Igbo", "Yorùbá"],
+    "tasks": ["Text classification"],
+    "url": "https://github.com/masakhane-io/masakhane-news",
+    "associated_publication_id": "pub-033",
+    "associated_dataset_id": "ds-067"
+  },
+  {
+    "id": "bench-004",
+    "name": "NaijaRC",
+    "description": "Multi-choice Reading Comprehension benchmark for Hausa, Yorùbá, and Igbo.",
+    "languages": ["Hausa", "Yorùbá", "Igbo"],
+    "tasks": ["Question answering"],
+    "url": "https://github.com/AremuAdeolaJr/NaijaRC",
+    "associated_publication_id": "pub-070",
+    "associated_dataset_id": "ds-064"
+  },
+  {
+    "id": "bench-005",
+    "name": "FLORES-Fix-4-Africa",
+    "description": "Audited and corrected FLORES machine translation evaluation benchmark for 4 African languages including Hausa.",
+    "languages": ["Hausa", "Multilingual / Cross-lingual"],
+    "tasks": ["Machine translation"],
+    "url": "https://github.com/dsfsi/flores-fix-4-africa",
+    "associated_publication_id": "pub-010",
+    "associated_dataset_id": "ds-076"
+  },
+  {
+    "id": "bench-006",
+    "name": "CIRAL (Cross-Lingual Information Retrieval)",
+    "description": "Test collection for cross-lingual information retrieval evaluations in African languages including Hausa and Yorùbá.",
+    "languages": ["Hausa", "Yorùbá"],
+    "tasks": ["Information extraction"],
+    "url": "https://github.com/ciralproject/ciral",
+    "associated_publication_id": "pub-043",
+    "associated_dataset_id": "ds-072"
+  },
+  {
+    "id": "bench-007",
+    "name": "AfroBench",
+    "description": "Comprehensive evaluation suite assessing Large Language Model performance across African languages and NLP tasks.",
+    "languages": ["Hausa", "Igbo", "Yorùbá", "Multilingual / Cross-lingual"],
+    "tasks": ["Generative AI and LLMs", "Multilingual and cross-lingual NLP"],
+    "url": null,
+    "associated_publication_id": "pub-222",
+    "associated_dataset_id": null
+  },
+  {
+    "id": "bench-008",
+    "name": "GLUE & SQuAD (Generic Reference Benchmarks)",
+    "description": "Standard English-centric NLU and reading comprehension benchmarks listed in datasets/README.md for comparative baseline framing.",
+    "languages": ["English"],
+    "tasks": ["Text classification", "Question answering"],
+    "url": "https://gluebenchmark.com/",
+    "associated_publication_id": null,
+    "associated_dataset_id": null
+  }
+]

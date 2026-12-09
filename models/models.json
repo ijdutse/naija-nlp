@@ -1,0 +1,79 @@
+[
+  {
+    "id": "model-001",
+    "name": "AfriBERTa (Large / Base)",
+    "architecture": "RoBERTa-style Transformer pretrained from scratch on 11 African languages",
+    "supported_languages": ["Hausa", "Igbo", "Yorùbá", "Nigerian Pidgin", "Amharic", "Gahuza", "Oromo", "Somali", "Swahili", "Tigrinya"],
+    "tasks": ["Named entity recognition", "Text classification", "Sentiment analysis"],
+    "parameters_or_scale": "~126M parameters (Large), trained on <1GB curated African news/BBC corpus",
+    "model_url": "https://huggingface.co/castorini/afriberta_large",
+    "associated_publication_id": "pub-217",
+    "notes": "Demonstrated in survey §4.2.2 that small, curated African-language corpora can outperform massive HRL joint training."
+  },
+  {
+    "id": "model-002",
+    "name": "xlm-roberta-large-masakhaner",
+    "architecture": "XLM-RoBERTa Large fine-tuned on MasakhaNER",
+    "supported_languages": ["Hausa", "Igbo", "Yorùbá", "Nigerian Pidgin", "Amharic", "Kinyarwanda", "Luganda", "Luo", "Swahili", "Wolof"],
+    "tasks": ["Named entity recognition"],
+    "parameters_or_scale": "550M parameters",
+    "model_url": "https://huggingface.co/Davlan/xlm-roberta-large-masakhaner",
+    "associated_publication_id": "pub-031",
+    "notes": "Directly linked in survey Table 4 footnote j."
+  },
+  {
+    "id": "model-003",
+    "name": "NLLB-200 (No Language Left Behind)",
+    "architecture": "Sparsely Gated Mixture-of-Experts / Dense Transformer MT",
+    "supported_languages": ["Hausa", "Igbo", "Yorùbá", "Multilingual / Cross-lingual"],
+    "tasks": ["Machine translation"],
+    "parameters_or_scale": "600M distilled to 54.5B MoE",
+    "model_url": "https://github.com/facebookresearch/fairseq/tree/nllb",
+    "associated_publication_id": "pub-279",
+    "notes": "Cited in survey bibliography and evaluated in Yorùbá-Pidgin and African translation studies."
+  },
+  {
+    "id": "model-004",
+    "name": "M2M-100",
+    "architecture": "Many-to-Many Multilingual Seq2Seq Transformer",
+    "supported_languages": ["Hausa", "Igbo", "Yorùbá", "Multilingual / Cross-lingual"],
+    "tasks": ["Machine translation"],
+    "parameters_or_scale": "418M / 1.2B parameters",
+    "model_url": "https://github.com/pytorch/fairseq/tree/master/examples/m2m_100",
+    "associated_publication_id": "pub-131",
+    "notes": "Linked in survey Table 4 footnote e."
+  },
+  {
+    "id": "model-005",
+    "name": "YorubaTwi-Embedding",
+    "architecture": "Curated Static & Contextual Word Embeddings",
+    "supported_languages": ["Yorùbá", "Twi"],
+    "tasks": ["Language modelling", "Named entity recognition"],
+    "parameters_or_scale": "Lightweight embeddings",
+    "model_url": "https://github.com/ajesujoba/YorubaTwi-Embedding",
+    "associated_publication_id": "pub-061",
+    "notes": "Linked in survey Table 4 footnote c; highlights diacritic impact on embedding quality."
+  },
+  {
+    "id": "model-006",
+    "name": "OkwuGbé Igbo ASR",
+    "architecture": "End-to-End Neural Speech Recognition",
+    "supported_languages": ["Igbo", "Fon"],
+    "tasks": ["Speech recognition"],
+    "parameters_or_scale": "Low-resource acoustic-linguistic pipeline",
+    "model_url": "https://github.com/chrisemezue/IgboASR",
+    "associated_publication_id": "pub-112",
+    "notes": "Linked in survey Table 4 footnote d."
+  },
+  {
+    "id": "model-007",
+    "name": "Yorùbá Attentive Seq2Seq Diacritic Restorer",
+    "architecture": "Attention-based Sequence-to-Sequence Character/Syllable Model",
+    "supported_languages": ["Yorùbá"],
+    "tasks": ["Diacritic restoration & orthography"],
+    "parameters_or_scale": "Lightweight Seq2Seq",
+    "model_url": "https://github.com/Niger-Volta-LTI/yoruba-adr",
+    "associated_publication_id": "pub-242",
+    "notes": "Linked in survey Table 3 footnote h."
+  }
+]

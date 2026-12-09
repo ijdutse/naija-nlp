@@ -1,0 +1,3147 @@
+[
+  {
+    "id": "ds-001",
+    "name": "Sentiment - ( Rakhmanov and Schlippe, 2022 )",
+    "description": "40,000 comments; MT-based translation from English; validated by skilled users",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Sentiment analysis",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 1 (Sentiment - ( Rakhmanov and Schlippe, 2022 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/MrLachin/HESAC",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-254"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-002",
+    "name": "Sentiment - ( Sani et al., 2022 ; Abdullahi et al., 2024 )",
+    "description": "Both utilised data from @BBCHAUSA; ( Abdullahi et al., 2024 ) is focused on shortened words for ambiguity resolution",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Sentiment analysis"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: limited (Validation: not_reported, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (Sentiment - ( Sani et al., 2022 ; Abdullahi et al., 2024 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-270",
+      "pub-006"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "limited",
+      "validation_performed": "not_reported",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-003",
+    "name": "Sentiment - ( Mohammed and Prasad, 2024 )",
+    "description": "Data augmented from English/Hausa dictionary; expert linguist validation",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Sentiment analysis"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: adequate)",
+    "source_and_collection": "Documented in Table 1 (Sentiment - ( Mohammed and Prasad, 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://drive.google.com/file/d/1OttyNIkxyfFYrWoIF2L_41J4TTR4KRcg/view?usp=sharing",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-193"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-004",
+    "name": "Sentiment - ( Shehu et al., 2024 )",
+    "description": "Lexicon dictionary for sentiment analysis; translated from English",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Sentiment analysis"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: partial (Validation: limited, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (Sentiment - ( Shehu et al., 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/harisushehu/Hausa-deep-sentiment-analysis",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-272"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "limited",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-005",
+    "name": "Sentiment - ( Mohammed and Prasad, 2023 )",
+    "description": "Lexicon-based resources for Hausa",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Sentiment analysis"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: partial)",
+    "source_and_collection": "Documented in Table 1 (Sentiment - ( Mohammed and Prasad, 2023 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://huggingface.co/datasets/mangaphd/hausaBERTdatatrain",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-192"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "partial",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-006",
+    "name": "POS/NER – ( Abubakar et al., 2019 )",
+    "description": "Hausa WordNet with pronunciation & utilises close class categories; BUK dictionary-based",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Part-of-speech tagging",
+      "Named entity recognition"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (POS/NER – ( Abubakar et al., 2019 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-015"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-007",
+    "name": "POS – ( Tukur et al., 2019a )",
+    "description": "developed a Hausa language POS tagset (HTS) consisting of 3000 words from various online sources",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Part-of-speech tagging",
+      "Named entity recognition"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "3000 words",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: adequate, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (POS – ( Tukur et al., 2019a ))",
+    "availability": "no_longer_accessible",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-287"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "broken_link_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-008",
+    "name": "Diacritic – ( Abubakar et al., 2024 )",
+    "description": "Voice data v15.0; 13h transcripts",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Diacritic restoration & orthography"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (Diacritic – ( Abubakar et al., 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://commonvoice.mozilla.org/en/datasets",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-016"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-009",
+    "name": "MT – ( Akinfaderin, 2020 )",
+    "description": "Hausa–English parallel corpus from JW300, Tanzil, Tatoeba, Wikimedia public datasets",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: not_reported (Validation: not_reported, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (MT – ( Akinfaderin, 2020 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/WalePhenomenon/Hausa-NMT",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "not_reported",
+      "validation_performed": "not_reported",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-010",
+    "name": "Visual – ( Abdulmumin et al., 2022 )",
+    "description": "Hausa Visual Genome (HaVG); image descriptions",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "image"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: adequate)",
+    "source_and_collection": "Documented in Table 1 (Visual – ( Abdulmumin et al., 2022 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "http://hdl.handle.net/11234/1-4749",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-196"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-011",
+    "name": "Offensive – ( Adam et al., 2024 )",
+    "description": "Hausa offensive content detection; user study conducted",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Text classification"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (Offensive – ( Adam et al., 2024 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-017"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-012",
+    "name": "Fake News – ( Imam et al., 2022 )",
+    "description": "Selection from 6 topics; real/fake news classification",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Text classification"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (Fake News – ( Imam et al., 2022 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-164"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-013",
+    "name": "Corpus – ( Inuwa-Dutse, 2021 )",
+    "description": "Collection of formal/informal Hausa corpus; parallel data",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Machine translation"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (Corpus – ( Inuwa-Dutse, 2021 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/ijdutse/hausa-corpus",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-165"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-014",
+    "name": "VQA – ( Parida et al., 2023 )",
+    "description": "Data for visual QA; translated from English",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Question answering"
+    ],
+    "modalities": [
+      "text",
+      "image",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: rigorous)",
+    "source_and_collection": "Documented in Table 1 (VQA – ( Parida et al., 2023 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-252"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "rigorous",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-015",
+    "name": "Hate Speech – ( Vargas et al., 2024 )",
+    "description": "Facebook comments; expert-annotated",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Text classification"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: adequate)",
+    "source_and_collection": "Documented in Table 1 (Hate Speech – ( Vargas et al., 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/franciellevargas/HausaHate",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-299"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-016",
+    "name": "Corpus – ( Wali and Nisioi, 2026 )",
+    "description": "400k sentence pairs; addressing textual anomalies in Hausa posts",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Part-of-speech tagging"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "400k sentence",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 1 (Corpus – ( Wali and Nisioi, 2026 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/ahmadmwali/HausaSeq2Seq",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-017",
+    "name": "Sexism – ( Muhammad et al., 2025c )",
+    "description": "translated from English; user study",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Text classification"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 1 (Sexism – ( Muhammad et al., 2025c ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/FatimaMuhammadAdam/Dataset-for-Sexism-Detection-in-Hausa-Language",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-194"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-018",
+    "name": "Threat – ( Zandam et al., 2023 )",
+    "description": "Threatening content from Twitter; detailed annotation",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Text classification"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 1 (Threat – ( Zandam et al., 2023 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-019",
+    "name": "Tools – ( Chiarcos et al., 2011 )",
+    "description": "Introduced ANNIS tool and resources for 25 African languages; unified annotation access",
+    "languages": [
+      "Hausa",
+      "Yorùbá",
+      "Multilingual / Cross-lingual"
+    ],
+    "language_codes_raw": "Hausa",
+    "nlp_tasks": [
+      "Cross-Language Tools"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: adequate)",
+    "source_and_collection": "Documented in Table 1 (Hausa) and Table 3 (Yorùbá) — Chiarcos et al., 2011 (merged duplicate row ds-049)",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-098"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-020",
+    "name": "IgboSentilex (( Ogbuju and Onyesolu, 2020 ))",
+    "description": "IgboSentilex: sentiment lexicons via Google Translate + manual correction",
+    "languages": [
+      "Igbo"
+    ],
+    "language_codes_raw": "Igbo",
+    "nlp_tasks": [
+      "Sentiment analysis"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: limited (Validation: limited, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 2 (Sentiment - ( Ogbuju and Onyesolu, 2020 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "limited",
+      "validation_performed": "limited",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-021",
+    "name": "BLARK (( Onyenwe et al., 2018 ))",
+    "description": "BLARK: 1M token corpus; 70-tag POS tagset; 300K tagged subcorpus",
+    "languages": [
+      "Igbo"
+    ],
+    "language_codes_raw": "Igbo",
+    "nlp_tasks": [
+      "Part-of-speech tagging",
+      "Named entity recognition"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "1M token",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: rigorous)",
+    "source_and_collection": "Documented in Table 2 (POS/NER - ( Onyenwe et al., 2018 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-238"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "rigorous",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-022",
+    "name": "IgboSum1500 (( Mbonu et al., 2022 ))",
+    "description": "IgboSum1500: translated news summaries; validated by native speakers",
+    "languages": [
+      "Igbo"
+    ],
+    "language_codes_raw": "Igbo",
+    "nlp_tasks": [
+      "Text summarisation",
+      "Text classification"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 2 (Text Summarisation - ( Mbonu et al., 2022 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-023",
+    "name": "Speech/ASR - ( Ana et al., 2024 ; Onuora et al., 2024 )",
+    "description": "Hate speech dataset; data creation is unclear",
+    "languages": [
+      "Igbo"
+    ],
+    "language_codes_raw": "Igbo",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation",
+      "Text classification"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: limited (Validation: limited, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 2 (Speech/ASR - ( Ana et al., 2024 ; Onuora et al., 2024 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-066",
+      "pub-234"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "limited",
+      "validation_performed": "limited",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-024",
+    "name": "Speech/ASR - ( Babatunde et al., 2026b )",
+    "description": "ASR & sentiment data; 750k user expressions and responses",
+    "languages": [
+      "Igbo"
+    ],
+    "language_codes_raw": "Igbo",
+    "nlp_tasks": [
+      "Sentiment analysis",
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 2 (Speech/ASR - ( Babatunde et al., 2026b ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-082"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-025",
+    "name": "Miscellaneous - ( Chioma and Nnadozie, 2023 )",
+    "description": "Web-based Igbo thesaurus; the tool is based on previous work",
+    "languages": [
+      "Igbo"
+    ],
+    "language_codes_raw": "Igbo",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: limited (Validation: not_reported, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 2 (Miscellaneous - ( Chioma and Nnadozie, 2023 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-100"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "limited",
+      "validation_performed": "not_reported",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-026",
+    "name": "Miscellaneous - ( Ajao et al., 2023 )",
+    "description": "data collected via scanning handwritten Igbo alphabets; 3,600 images collected",
+    "languages": [
+      "Igbo"
+    ],
+    "language_codes_raw": "Igbo",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "image"
+    ],
+    "size": "3,600 images",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: limited (Validation: not_reported, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 2 (Miscellaneous - ( Ajao et al., 2023 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-053"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "limited",
+      "validation_performed": "not_reported",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-027",
+    "name": "Miscellaneous - ( Okoloegbo et al., 2022 )",
+    "description": "1800 collection of popular pidgin phrases and slangs; Igbo and Pidgin data translated to English",
+    "languages": [
+      "Igbo"
+    ],
+    "language_codes_raw": "Igbo",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: not_reported, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 2 (Miscellaneous - ( Okoloegbo et al., 2022 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-224"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "not_reported",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-028",
+    "name": "Miscellaneous - ( Nganga and Achebe, 2020 )",
+    "description": "Audio databank for Igbo dialects; Igbo lexicographical work toproceed in keeping with international standards",
+    "languages": [
+      "Igbo"
+    ],
+    "language_codes_raw": "Igbo",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: not_reported, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 2 (Miscellaneous - ( Nganga and Achebe, 2020 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-202"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "not_reported",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-029",
+    "name": "MA/DR a - ( Adebara et al., 2021 )",
+    "description": "Bare nouns disambiguation in Yorùbá",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "MA / DR"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: limited, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (MA/DR a - ( Adebara et al., 2021 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-020"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "limited",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-030",
+    "name": "YoTEx framework (( Oluwatoyin and Opeyemi, 2018 ))",
+    "description": "YoTEx framework: 2.8M word corpus; 450K word database",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "MA / DR"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "2.8M word",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (DR - ( Oluwatoyin and Opeyemi, 2018 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-231"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-031",
+    "name": "DR - ( Adewole et al., 2020 )",
+    "description": "YorubaÉlision, an elision resolution tool for Yorùbá text",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Diacritic restoration & orthography"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: limited, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (DR - ( Adewole et al., 2020 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-038"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "limited",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-032",
+    "name": "DR - ( Scannell, 2011 )",
+    "description": "Automatic unicodification; support many languages",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Diacritic restoration & orthography"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 3 (DR - ( Scannell, 2011 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "http://sourceforge.net/projects/lingala/",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-271"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-033",
+    "name": "DR - ( Adegbola, 2016 )",
+    "description": "diacritised & undiacritided data + analogy test sets for evaluating Yorùbá embeddings",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "MA / DR"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 3 (DR - ( Adegbola, 2016 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/tosingithub/ydesk",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-024"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-034",
+    "name": "TTS - ( Afolabi et al., 2013 )",
+    "description": "Audio database for Yoruba consonant-vowels",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Speech synthesis",
+      "Machine translation"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: not_reported, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (TTS - ( Afolabi et al., 2013 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-044"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "not_reported",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-035",
+    "name": "TTS/ASR - ( Ahia et al., 2024 )",
+    "description": "YORÙLECT data covering 4 dialects; parallel text/speech across 3 domains",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Speech synthesis",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 3 (TTS/ASR - ( Ahia et al., 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/orevaahia/yorulect",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-047"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-036",
+    "name": "TTS - ( Emmanuel, 2021 )",
+    "description": "7,376 phrases/sentences; phonetically balanced corpus",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Speech synthesis",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "7,376 phrases",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (TTS - ( Emmanuel, 2021 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-118"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-037",
+    "name": "ASR - ( Gutkin et al., 2020 )",
+    "description": "4 hours of 48kHz recordings from 36 volunteers; fully diacritised for TTS",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Speech synthesis",
+      "Machine translation"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "4 hours",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: partial)",
+    "source_and_collection": "Documented in Table 3 (ASR - ( Gutkin et al., 2020 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://repo.sadilar.org/",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-147"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "partial",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-038",
+    "name": "ASR - ( Abolade, 2026 )",
+    "description": "6 hours recording of 5000 Yoruba proverbs (Òwe-voice) datasets",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "6 hours",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 3 (ASR - ( Abolade, 2026 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/Holuwasege/OWE-Voice-Evaluation",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-293"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-039",
+    "name": "Corpus - ( Fagbolu et al., 2015 )",
+    "description": "Yorùbá corpus for translation + POS tagging lexicon",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Part-of-speech tagging",
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (Corpus - ( Fagbolu et al., 2015 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-281"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-040",
+    "name": "Corpus - ( Iyanda, 2015 )",
+    "description": "large scaled data; 291,392 words from various sources",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "291,392 words",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: limited (Validation: limited, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (Corpus - ( Iyanda, 2015 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-167"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "limited",
+      "validation_performed": "limited",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-041",
+    "name": "Corpus - ( Akande and Opateye, 2026 )",
+    "description": "1846 manually annotated data; parallel dataset of Yoruba sentences + Nigerian Pidgin translations",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (Corpus - ( Akande and Opateye, 2026 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-054"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-042",
+    "name": "Event Extraction - ( Ademusire and Ninan, 2023 )",
+    "description": "Annotated text corpus from Yoruba folktale books",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Sentiment analysis"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (Event Extraction - ( Ademusire and Ninan, 2023 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-035"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-043",
+    "name": "Sentiment - ( Adeniji et al., 2024 )",
+    "description": "Sentiment lexicon from Bible, comments, Yorùbá dictionary",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Sentiment analysis"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (Sentiment - ( Adeniji et al., 2024 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-283"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-044",
+    "name": "YOSM data (( Shode et al., 2022 ))",
+    "description": "YOSM data: 1,500 reviews translated from English; MT translation + validation by natives",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Sentiment analysis",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "1,500 reviews",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 3 (Sentiment - ( Shode et al., 2022 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/IyanuSh/YOSM",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-274"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-045",
+    "name": "Sentiment - ( Babatunde et al., 2026a )",
+    "description": "2000 movie reviews data accounting for diacritic",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Sentiment analysis",
+      "Diacritic restoration & orthography"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: partial)",
+    "source_and_collection": "Documented in Table 3 (Sentiment - ( Babatunde et al., 2026a ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-080"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "partial",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-046",
+    "name": "POS - ( Adedjouma et al., 2013 )",
+    "description": "312,562 word corpus for POS tagging and translation",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Part-of-speech tagging",
+      "Named entity recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "312,562 word",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (POS - ( Adedjouma et al., 2013 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-022"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-047",
+    "name": "POS - ( Toyin et al., 2024 )",
+    "description": "1,000 manually tagged sentences; HMM-based tagger",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Part-of-speech tagging",
+      "Named entity recognition"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (POS - ( Toyin et al., 2024 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-048",
+    "name": "YANKARI (( Akpobi, 2024 ))",
+    "description": "YANKARI: 51,407 documents; 30M+ tokens; Native speaker review",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "51,407 documents",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (Corpus - ( Akpobi, 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://huggingface.co/datasets/acflp/YANKARI",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-050",
+    "name": "Ontology - ( Okediya et al., 2019 )",
+    "description": "General purpose ontology from multiple sources",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Part-of-speech tagging",
+      "Named entity recognition"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: limited, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (Ontology - ( Okediya et al., 2019 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-228"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "limited",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-051",
+    "name": "DR - ( Orife, 2018 )",
+    "description": "Sequence-to-Sequence model; evaluation dataset",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: partial)",
+    "source_and_collection": "Documented in Table 3 (DR - ( Orife, 2018 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/Holuwasege/OWE-Voice-Evaluation",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-242"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "partial",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-052",
+    "name": "DR - ( Adegbola et al., 2011 )",
+    "description": "MS Vista localisation glossary; Yorùbá terminologies",
+    "languages": [
+      "Yorùbá"
+    ],
+    "language_codes_raw": "Yorùbá",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: limited, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 3 (DR - ( Adegbola et al., 2011 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-290"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "limited",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-053",
+    "name": "MT/NER - ( Adelani, 2022 )",
+    "description": "one of the largest human-annotated corpora for 21 African languages for NER & MT",
+    "languages": [
+      "Multilingual"
+    ],
+    "language_codes_raw": "21",
+    "nlp_tasks": [
+      "Named entity recognition",
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: adequate)",
+    "source_and_collection": "Documented in Table 4 (MT/NER - ( Adelani, 2022 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/dadelani/africanlp-resources",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-030"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-054",
+    "name": "ASR - ( Ajagbe, 2024 )",
+    "description": "Antenatal speech dataset; Yoruba & Pidgin",
+    "languages": [
+      "Yorùbá",
+      "Nigerian Pidgin"
+    ],
+    "language_codes_raw": "Y,P",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 4 (ASR - ( Ajagbe, 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/Adeola80/Antenatal-Speech",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-051"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-055",
+    "name": "Embeddings - ( Alabi et al., 2020 )",
+    "description": "Contextual embeddings; NER annotations",
+    "languages": [
+      "Yorùbá",
+      "Twi"
+    ],
+    "language_codes_raw": "Y,Twi",
+    "nlp_tasks": [
+      "Named entity recognition",
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: partial)",
+    "source_and_collection": "Documented in Table 4 (Embeddings - ( Alabi et al., 2020 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/ajesujoba/YorubaTwi-Embedding",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-061"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "partial",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-056",
+    "name": "ASR - ( Amuda et al., 2010 )",
+    "description": "Nigerian-accented English audio-visual data (UISpeech)",
+    "languages": [
+      "Hausa",
+      "Yorùbá",
+      "Igbo",
+      "Tiv",
+      "Fulfulde"
+    ],
+    "language_codes_raw": "H,Y,I,Tiv,Ful",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "audio",
+      "image",
+      "video",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 4 (ASR - ( Amuda et al., 2010 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-065"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-057",
+    "name": "ASR - ( Dossou and Emezue, 2021 )",
+    "description": "OkwuGbé ASR for Fon & Igbo",
+    "languages": [
+      "Fon",
+      "Igbo"
+    ],
+    "language_codes_raw": "Fon,I",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: partial)",
+    "source_and_collection": "Documented in Table 4 (ASR - ( Dossou and Emezue, 2021 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/chrisemezue/IgboASR",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "partial",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-058",
+    "name": "M2M-100 (( Fan et al., 2021 ))",
+    "description": "M2M-100: supports direct translation between any pair of 100 languages",
+    "languages": [
+      "Hausa",
+      "Igbo",
+      "Yorùbá"
+    ],
+    "language_codes_raw": "H, I, Y + others",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "100 languages",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: partial)",
+    "source_and_collection": "Documented in Table 4 (MT - ( Fan et al., 2021 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/pytorch/fairseq/tree/master/examples/m2m_100",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-131"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "partial",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-059",
+    "name": "MT/QA - ( Godslove and Nayak, 2024 )",
+    "description": "Trilingual conversation model",
+    "languages": [
+      "English",
+      "Hindi",
+      "Yorùbá"
+    ],
+    "language_codes_raw": "E,Hindi,Y",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation",
+      "Question answering"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 4 (MT/QA - ( Godslove and Nayak, 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/juliusco/trilingual-ConvQA",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-141"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-060",
+    "name": "Afriwoz (( Adewumi et al., 2023 ))",
+    "description": "Afriwoz: dialogue datasets for 6 African languages; 9,000 turns, 1,500 turns/language",
+    "languages": [
+      "Multilingual"
+    ],
+    "language_codes_raw": "Multiple",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Machine translation",
+      "Generative AI and LLMs"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "9,000 turns",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: rigorous)",
+    "source_and_collection": "Documented in Table 4 (Dialogue - ( Adewumi et al., 2023 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/masakhane-io/chatbots-african-languages",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-041"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "rigorous",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-061",
+    "name": "NaijaSenti (( Muhammad et al., 2022 ))",
+    "description": "NaijaSenti: 30K labelled tweets for 4 languages",
+    "languages": [
+      "Hausa",
+      "Yorùbá",
+      "Igbo",
+      "Nigerian Pidgin"
+    ],
+    "language_codes_raw": "H,Y,I,P",
+    "nlp_tasks": [
+      "Sentiment analysis"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "4 languages",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: rigorous)",
+    "source_and_collection": "Documented in Table 4 (Sentiment - ( Muhammad et al., 2022 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/hausanlp/NaijaSenti",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "rigorous",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-062",
+    "name": "SentiLeye (( Ogunleye et al., 2023 ))",
+    "description": "SentiLeye: 346K tweets from bank customers",
+    "languages": [
+      "English",
+      "Nigerian Pidgin"
+    ],
+    "language_codes_raw": "E,P",
+    "nlp_tasks": [
+      "Sentiment analysis"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "346K tweets",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 4 (Sentiment - ( Ogunleye et al., 2023 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://www.kaggle.com/batoog/datasets",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-219"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-063",
+    "name": "MasakhaNER (( Adelani et al., 2021 ))",
+    "description": "MasakhaNER: NER for 10 African languages",
+    "languages": [
+      "Multilingual"
+    ],
+    "language_codes_raw": "10",
+    "nlp_tasks": [
+      "Part-of-speech tagging",
+      "Named entity recognition"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: adequate)",
+    "source_and_collection": "Documented in Table 4 (NER - ( Adelani et al., 2021 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://huggingface.co/Davlan/xlm-roberta-large-masakhaner",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-112"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-064",
+    "name": "NaijaRC (( Aremu et al., 2024 ))",
+    "description": "NaijaRC: Multi-choice reading comprehension data",
+    "languages": [
+      "Hausa",
+      "Yorùbá",
+      "Igbo"
+    ],
+    "language_codes_raw": "H,Y,I",
+    "nlp_tasks": [
+      "Question answering"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 4 (RC - ( Aremu et al., 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/AremuAdeolaJr/NaijaRC",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-070"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-065",
+    "name": "MasakhaNEWS (( Adelani et al., 2023 ))",
+    "description": "MasakhaNEWS: News topic classification for 16 languages",
+    "languages": [
+      "Hausa",
+      "Igbo",
+      "Yorùbá"
+    ],
+    "language_codes_raw": "H, I, Y + others",
+    "nlp_tasks": [
+      "Text summarisation",
+      "Text classification"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "16 languages",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: adequate)",
+    "source_and_collection": "Documented in Table 5 (TC - ( Adelani et al., 2023 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/masakhane-io/masakhane-news",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-033"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-066",
+    "name": "TC - ( Olalekan et al., 2022 )",
+    "description": "Multilingual text classification",
+    "languages": [
+      "English",
+      "Yorùbá",
+      "Hausa"
+    ],
+    "language_codes_raw": "E,Y,H",
+    "nlp_tasks": [
+      "Text summarisation",
+      "Text classification"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 5 (TC - ( Olalekan et al., 2022 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-227"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-067",
+    "name": "MassiveSumm (( Varab and Schluter, 2021 ))",
+    "description": "MassiveSumm: covers 28.8M articles in 92 languages",
+    "languages": [
+      "Hausa",
+      "Igbo",
+      "Yorùbá"
+    ],
+    "language_codes_raw": "H, I, Y + others",
+    "nlp_tasks": [
+      "Text summarisation",
+      "Text classification"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "28.8M articles",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: partial)",
+    "source_and_collection": "Documented in Table 5 (TS - ( Varab and Schluter, 2021 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/danielvarab/massive-summ",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-298"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "partial",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-068",
+    "name": "IrokoBench (( Adelani et al., 2024 ))",
+    "description": "IrokoBench: translated benchmark for NLI, math, QA for 17 languages",
+    "languages": [
+      "Hausa",
+      "Igbo",
+      "Yorùbá"
+    ],
+    "language_codes_raw": "H, I, Y + others",
+    "nlp_tasks": [
+      "Question answering"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "17 languages",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: rigorous)",
+    "source_and_collection": "Documented in Table 5 (Benchmark - ( Adelani et al., 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/masakhane-io/masakhane-nlu",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-034"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "rigorous",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-069",
+    "name": "Dialogue - ( Adewumi, 2022b )",
+    "description": "Cross-lingual dialogue generation for 6 languages",
+    "languages": [
+      "Hausa",
+      "Yorùbá",
+      "Nigerian Pidgin"
+    ],
+    "language_codes_raw": "H, Y, P + Others",
+    "nlp_tasks": [
+      "Named entity recognition",
+      "Generative AI and LLMs"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "6 languages",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 5 (Dialogue - ( Adewumi, 2022b ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-189"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-070",
+    "name": "CIRAL (( Adeyemi et al., 2024 ))",
+    "description": "CIRAL: Cross-lingual retrieval in many languages",
+    "languages": [
+      "Hausa",
+      "Yorùbá"
+    ],
+    "language_codes_raw": "H, Y + Others",
+    "nlp_tasks": [
+      "Information extraction"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 5 (CLIR - ( Adeyemi et al., 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/ciralproject/ciral",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-226"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-071",
+    "name": "Hate Speech - ( Aliyu et al., 2024 )",
+    "description": "Hate speech/offensive tweets",
+    "languages": [
+      "Hausa",
+      "Yorùbá",
+      "Igbo"
+    ],
+    "language_codes_raw": "H,Y,I",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Text classification"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: partial (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 5 (Hate Speech - ( Aliyu et al., 2024 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-064"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "partial",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-072",
+    "name": "AFRIHATE (( Muhammad et al., 2025a ))",
+    "description": "AFRIHATE: large scale offensive content in 15 languages",
+    "languages": [
+      "Hausa",
+      "Igbo",
+      "Yorùbá",
+      "Nigerian Pidgin"
+    ],
+    "language_codes_raw": "H, I, Y, P + Others",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Text classification"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "15 languages",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: adequate)",
+    "source_and_collection": "Documented in Table 5 (Hate Speech - ( Muhammad et al., 2025a ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/AfriHate/AfriHate",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-195"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-073",
+    "name": "Lexicon - ( Ferroggiaro, 2018 )",
+    "description": "Hate speech lexicon",
+    "languages": [
+      "Multilingual"
+    ],
+    "language_codes_raw": "—",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Text classification"
+    ],
+    "modalities": [
+      "text",
+      "audio",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: partial, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 5 (Lexicon - ( Ferroggiaro, 2018 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-132"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-074",
+    "name": "FLORES - ( Abdulmumin et al., 2024 )",
+    "description": "Corrected FLORES dataset for 4 African languages",
+    "languages": [
+      "Hausa"
+    ],
+    "language_codes_raw": "H + Others",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: adequate)",
+    "source_and_collection": "Documented in Table 5 (FLORES - ( Abdulmumin et al., 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/dsfsi/flores-fix-4-africa",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-075",
+    "name": "OCR - ( Kolak and Resnik, 2005 )",
+    "description": "Weighted finite state machine OCR suitable for low-resource languages",
+    "languages": [
+      "Multilingual"
+    ],
+    "language_codes_raw": "Multi",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 5 (OCR - ( Kolak and Resnik, 2005 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [
+      "pub-172"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-076",
+    "name": "Offensive Content - ( Tonneau et al., 2024 )",
+    "description": "35,976 annotated dataset for hate speech detection",
+    "languages": [
+      "Hausa",
+      "Igbo",
+      "Yorùbá"
+    ],
+    "language_codes_raw": "H, I, Y",
+    "nlp_tasks": [
+      "Speech recognition",
+      "Text classification"
+    ],
+    "modalities": [
+      "audio"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: rigorous (Validation: rigorous, IAA: rigorous)",
+    "source_and_collection": "Documented in Table 5 (Offensive Content - ( Tonneau et al., 2024 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/worldbank/NaijaHate",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-282"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "rigorous",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-077",
+    "name": "Corpus - ( Ogundepo, 2023 )",
+    "description": "Cross-lingual retrieval dataset (AfriCLIRMatrix) for many African languages",
+    "languages": [
+      "Hausa",
+      "Igbo",
+      "Yorùbá"
+    ],
+    "language_codes_raw": "H, I, Y + Others",
+    "nlp_tasks": [
+      "Information extraction"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: not_reported)",
+    "source_and_collection": "Documented in Table 5 (Corpus - ( Ogundepo, 2023 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://github.com/castorini/africlirmatrix",
+    "additional_urls": [],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-218"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-078",
+    "name": "Image Captioning - ( Oduwole et al., 2026 )",
+    "description": "image-based datasets (Flickr8k) for semantic and contextual alignment",
+    "languages": [
+      "Multilingual"
+    ],
+    "language_codes_raw": "Multi",
+    "nlp_tasks": [
+      "Miscellaneous"
+    ],
+    "modalities": [
+      "text",
+      "image",
+      "multimodal"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Unknown",
+    "annotation_methodology": "Survey rating: adequate (Validation: partial, IAA: partial)",
+    "source_and_collection": "Documented in Table 5 (Image Captioning - ( Oduwole et al., 2026 ))",
+    "availability": "upon_request_or_unknown",
+    "download_url": null,
+    "additional_urls": [],
+    "license": "Unknown / Requires verification",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "partial",
+      "inter_annotator_agreement": "partial",
+      "data_accessibility": "not_reported"
+    },
+    "known_limitations": "Missing IAA or public access where indicated in survey Table 6 quality audit.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-079",
+    "name": "News Classification - ( Ogunrinde and Yusuf, 2026 )",
+    "description": "10,000 online news articles",
+    "languages": [
+      "Hausa",
+      "Igbo",
+      "Yorùbá",
+      "Nigerian Pidgin"
+    ],
+    "language_codes_raw": "H, I, Y, P",
+    "nlp_tasks": [
+      "Text classification"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Not specified in summary table",
+    "data_format": "Varies by repository (CSV/JSON/TXT/WAV — verify at source)",
+    "annotation_methodology": "Survey rating: adequate (Validation: adequate, IAA: adequate)",
+    "source_and_collection": "Documented in Table 5 (News Classification - ( Ogunrinde and Yusuf, 2026 ))",
+    "availability": "publicly_downloadable",
+    "download_url": "https://drive.google.com/file/d/1KGP0kuMvqu8emlECPpxONAZslyXmD-p0/view",
+    "additional_urls": [
+      "https://docs.google.com/spreadsheets/d/1zIuirE2m7Sk2OWuY9o2doanNCpmCzDoLyekoEb96ee4/edit?gid=0#gid=0"
+    ],
+    "license": "Open license (verify on hosting repository)",
+    "introducing_publication_ids": [
+      "pub-220"
+    ],
+    "quality_indicators": {
+      "annotation_reported": "adequate",
+      "validation_performed": "adequate",
+      "inter_annotator_agreement": "adequate",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Documented with annotation, validation, and public URL in survey.",
+    "actively_maintained": null,
+    "maintenance_note": "Requires periodic URL & repository check",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-080",
+    "name": "Universal Dependencies (Multilingual Dependency Treebanks)",
+    "description": "A collection of annotated datasets for dependency parsing across over 100 languages (listed in datasets/README.md).",
+    "languages": [
+      "Multilingual / Cross-lingual"
+    ],
+    "language_codes_raw": "Multilingual",
+    "nlp_tasks": [
+      "Computational linguistics",
+      "Part-of-speech tagging"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Varies by language",
+    "data_format": "CoNLL-U",
+    "annotation_methodology": "Universal Dependencies cross-linguistic annotation guidelines",
+    "source_and_collection": "Listed in datasets/README.md Data Sources",
+    "availability": "publicly_downloadable",
+    "download_url": "https://universaldependencies.org/",
+    "additional_urls": [],
+    "license": "CC BY-SA 4.0",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "rigorous",
+      "validation_performed": "rigorous",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Minimal or zero coverage for many Nigerian low-resource languages.",
+    "actively_maintained": true,
+    "maintenance_note": "Actively maintained by Universal Dependencies consortium",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ds-081",
+    "name": "Common Crawl (Multilingual Web Corpus)",
+    "description": "Large-scale open repository of web crawl data used for pretraining multilingual language models (listed in datasets/README.md).",
+    "languages": [
+      "Multilingual / Cross-lingual"
+    ],
+    "language_codes_raw": "Multilingual",
+    "nlp_tasks": [
+      "Language modelling"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "size": "Petabyte-scale web archive",
+    "data_format": "WARC / WET / WAT",
+    "annotation_methodology": "Unannotated web crawl",
+    "source_and_collection": "Listed in datasets/README.md Data Sources",
+    "availability": "publicly_downloadable",
+    "download_url": "https://commoncrawl.org/",
+    "additional_urls": [],
+    "license": "Common Crawl Terms of Use",
+    "introducing_publication_ids": [],
+    "quality_indicators": {
+      "annotation_reported": "not_reported",
+      "validation_performed": "not_reported",
+      "inter_annotator_agreement": "not_reported",
+      "data_accessibility": "accessible"
+    },
+    "known_limitations": "Very sparse, noisy representation of Nigerian low-resource languages.",
+    "actively_maintained": true,
+    "maintenance_note": "Monthly crawls maintained by Common Crawl Foundation",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  }
+]

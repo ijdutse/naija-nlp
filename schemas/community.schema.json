@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NaijaNLP Community or Initiative",
+  "type": "object",
+  "required": ["id", "name", "entity_type", "description", "website", "verification_status", "last_checked"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^(comm|init)-[0-9]{3,}$" },
+    "name": { "type": "string" },
+    "entity_type": {
+      "type": "string",
+      "enum": [
+        "research_lab",
+        "university",
+        "language_tech_initiative",
+        "research_community",
+        "workshop_or_conference",
+        "open_source_project",
+        "funding_collaborative"
+      ]
+    },
+    "description": { "type": "string" },
+    "website": { "type": ["string", "null"] },
+    "participation_info": { "type": "string" },
+    "verification_status": { "type": "string", "enum": ["verified", "partially_verified", "unverified"] },
+    "last_checked": { "type": "string", "format": "date" }
+  }
+}

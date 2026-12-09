@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-08",
+  "publication_types": {
+    "journal_article": 86,
+    "conference_paper": 98,
+    "thesis": 7,
+    "conference_or_journal": 69,
+    "workshop_paper": 40,
+    "preprint": 17
+  },
+  "tool_categories": {
+    "executable_software": 4,
+    "framework": 3,
+    "pretrained_model": 6,
+    "conceptual_methodology": 2
+  },
+  "linguistic_resource_types": {
+    "Dictionary": 1,
+    "Bilingual / Multilingual Lexicon": 3,
+    "Language Corpus": 1,
+    "Terminology Database": 2,
+    "Dialectal Resource": 2,
+    "Speech & Pronunciation Recording": 1,
+    "Phonetic / Phonological Resource": 1,
+    "Orthographic & Spelling Resource": 1,
+    "Grammar Resource": 1,
+    "Morphological Resource": 1,
+    "Parallel Corpus": 1,
+    "Language Documentation & Preservation": 1,
+    "Pronunciation Dictionary": 1,
+    "Word List": 1
+  },
+  "dataset_availability": {
+    "publicly_downloadable": 41,
+    "upon_request_or_unknown": 38,
+    "no_longer_accessible": 1
+  },
+  "project_levels": {
+    "MSc": 5,
+    "PhD": 3,
+    "Undergraduate": 3,
+    "Academic research": 2,
+    "Industry & professional": 2
+  }
+}

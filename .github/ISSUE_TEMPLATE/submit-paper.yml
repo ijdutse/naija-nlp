@@ -1,0 +1,42 @@
+name: Submit Research Publication
+description: Propose a Nigerian NLP research paper for maintainer verification and catalog inclusion.
+labels: ["publication", "needs-verification"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Publication Title
+      placeholder: Exact original title
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+    validations:
+      required: true
+  - type: input
+    id: year_and_venue
+    attributes:
+      label: Year & Journal/Conference
+    validations:
+      required: true
+  - type: input
+    id: doi_or_url
+    attributes:
+      label: DOI or Publisher / Open-Access URL
+    validations:
+      required: true
+  - type: input
+    id: languages
+    attributes:
+      label: Nigerian Language(s) Covered
+      placeholder: e.g., Hausa, Yorùbá, Igbo, Fulfulde, Kanuri, Tiv, Nupe, Gbagyi, Ibibio
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Main Contributions & Limitations
+    validations:
+      required: true

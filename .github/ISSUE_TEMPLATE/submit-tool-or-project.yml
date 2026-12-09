@@ -1,0 +1,31 @@
+name: Submit Tool, Model, or Project Idea
+description: Propose an NLP tool, pretrained model, or research project idea for NaijaNLP.
+labels: ["tool-or-project", "needs-verification"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Submission Kind
+      options:
+        - Executable Software
+        - Pretrained Model
+        - Framework / API
+        - Research Project Idea
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Name or Project Title
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: Repository / Model / Literature Reference URL
+  - type: textarea
+    id: details
+    attributes:
+      label: Languages, Tasks, Evaluation Metrics & Ethical Considerations
+    validations:
+      required: true

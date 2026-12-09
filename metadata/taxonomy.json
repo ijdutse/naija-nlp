@@ -1,0 +1,66 @@
+{
+  "version": "1.0.0",
+  "design_principles": [
+    "Avoid treating Hausa, Yorùbá, and Igbo as representative of Nigeria's 500+ languages.",
+    "Allow multi-label assignment across languages, themes, tasks, and modalities.",
+    "Distinguish verified survey resources from supplementary or community submissions."
+  ],
+  "dimensions": {
+    "languages": [
+      { "name": "Hausa", "iso_639_3": "hau", "family": "Afro-Asiatic (Chadic)", "survey_status": "Major focus in NaijaNLP survey (171 mentions, 20 resource studies in Table 1)" },
+      { "name": "Yorùbá", "iso_639_3": "yor", "family": "Niger-Congo (Volta-Niger)", "survey_status": "Major focus in NaijaNLP survey (179 mentions, 24 resource studies in Table 3)" },
+      { "name": "Igbo", "iso_639_3": "ibo", "family": "Niger-Congo (Volta-Niger)", "survey_status": "Major focus in NaijaNLP survey (120 mentions, 10 resource studies in Table 2)" },
+      { "name": "Nigerian Pidgin", "iso_639_3": "pcm", "family": "English-based Creole", "survey_status": "Covered in multilingual studies (NaijaSenti, Antenatal Speech, AfriHate, Bigi et al.)" },
+      { "name": "Fulfulde", "iso_639_3": "fuv", "family": "Niger-Congo (Atlantic)", "survey_status": "Minimal representation in survey (UISpeech audio-visual corpus); high-priority gap" },
+      { "name": "Kanuri", "iso_639_3": "knc", "family": "Nilo-Saharan (Saharan)", "survey_status": "Minimal representation in survey (4 mentions); high-priority gap" },
+      { "name": "Tiv", "iso_639_3": "tiv", "family": "Niger-Congo (Southern Bantoid)", "survey_status": "Minimal representation in survey (UISpeech audio-visual corpus); high-priority gap" },
+      { "name": "Nupe", "iso_639_3": "nup", "family": "Niger-Congo (Nupoid)", "survey_status": "Not covered in survey corpus (0 mentions); future expansion track" },
+      { "name": "Gbagyi", "iso_639_3": "gbr", "family": "Niger-Congo (Nupoid)", "survey_status": "Not covered in survey corpus (0 mentions); future expansion track" },
+      { "name": "Ibibio", "iso_639_3": "ibb", "family": "Niger-Congo (Cross River)", "survey_status": "Not covered in survey corpus (0 mentions); future expansion track" },
+      { "name": "Other Nigerian languages", "iso_639_3": "mul", "family": "Multiple (500+ languages)", "survey_status": "Extensible slot for Efik, Idoma, Igala, Urhobo, Ebira, Berom, Edo, Ijaw, etc." }
+    ],
+    "research_areas": [
+      "Machine translation",
+      "Sentiment analysis",
+      "Text classification",
+      "Speech recognition",
+      "Speech synthesis",
+      "Information extraction",
+      "Question answering",
+      "Text summarisation",
+      "Named entity recognition",
+      "Language identification",
+      "Morphological analysis",
+      "Language modelling",
+      "Computational linguistics",
+      "Generative AI and LLMs",
+      "Multilingual and cross-lingual NLP",
+      "Diacritic restoration & orthography",
+      "Part-of-speech tagging"
+    ],
+    "resource_types": [
+      "Research Publication",
+      "Dataset / Corpus",
+      "Executable Software",
+      "Pretrained Model",
+      "Framework",
+      "API / Service",
+      "Conceptual Methodology",
+      "Linguistic Resource",
+      "Evaluation Benchmark",
+      "Tutorial / Educational Material"
+    ],
+    "modalities": ["text", "audio", "image", "video", "multimodal"],
+    "availability": [
+      "publicly_downloadable",
+      "upon_request_or_unknown",
+      "no_longer_accessible"
+    ],
+    "research_maturity": [
+      "foundational_theory",
+      "prototype_or_pilot",
+      "benchmarked_dataset_or_model",
+      "production_or_widely_adopted"
+    ]
+  }
+}

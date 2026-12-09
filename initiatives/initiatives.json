@@ -1,0 +1,90 @@
+[
+  {
+    "id": "init-001",
+    "name": "African Languages Technology Initiative (Alt-i)",
+    "entity_type": "language_tech_initiative",
+    "description": "Pioneering Nigerian initiative (Adegbola, 2009) focused on localizing computing systems, keyboards, orthography, and NLP support for Yorùbá and Nigerian languages.",
+    "website": null,
+    "participation_info": "Referenced in survey §4.2.1 & §4.2.2 (Adegbola, 2009; Adegbola et al., 2011).",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "init-002",
+    "name": "AfricaNLP Workshops (ICLR / ACL)",
+    "entity_type": "workshop_or_conference",
+    "description": "Annual flagship workshop series (including AfricanNLP 2025: Multilingual and Multicultural-aware LLMs) fostering dialogue and shared tasks on African low-resource NLP.",
+    "website": "https://sites.google.com/view/africanlp2025/homep",
+    "participation_info": "Open call for papers, posters, and shared-task participation co-located with ICLR/ACL.",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "init-003",
+    "name": "AI for Development (AI4D) Funders Collaborative",
+    "entity_type": "funding_collaborative",
+    "description": "Global funders collaborative supporting inclusive, responsible AI made by and for communities in the Global South, highlighted in both README.md and survey §4.2.2.",
+    "website": "https://www.ai4d-collaborative.org/",
+    "participation_info": "Grant calls, policy roundtables, and Global South research partnerships.",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "init-004",
+    "name": "AI4D African Languages Lab (IDRC)",
+    "entity_type": "language_tech_initiative",
+    "description": "IDRC-supported language development lab seeking dataset enrichment, training, and mentorship programs across African languages.",
+    "website": "https://idrc-crdi.ca/en/what-we-do/projects-we-support/project/ai4d-african-languages-lab#:~:text=Specifically%2C%20the%20language%20lab%20seeks,training%20and%20mentorship%20programs%3B%20and",
+    "participation_info": "Capacity building, mentorship cohorts, and open African language dataset grants.",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "init-005",
+    "name": "Lacuna Fund (Language Datasets)",
+    "entity_type": "funding_collaborative",
+    "description": "Collaborative fund supporting creation of open, labeled, representative datasets for low-resource African languages, cited in survey §4.2.2.",
+    "website": "https://lacunafund.org/datasets/language/",
+    "participation_info": "Competitive dataset creation grants for underrepresented language communities.",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "init-006",
+    "name": "SADiLaR (South African Centre for Digital Language Resources)",
+    "entity_type": "language_tech_initiative",
+    "description": "Institutional digital repository hosting open-access African speech and text resources, including Gutkin et al. (2020) 48kHz Yorùbá TTS/ASR recordings.",
+    "website": "https://repo.sadilar.org/",
+    "participation_info": "Open repository search and dataset deposition.",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "init-007",
+    "name": "SemEval Shared Tasks (African Language Tracks)",
+    "entity_type": "workshop_or_conference",
+    "description": "International semantic evaluation shared tasks hosting African language tracks on semantic textual relatedness, sentiment analysis, and hate speech (e.g., Salahudeen et al., 2024; Ousidhoum et al., 2024).",
+    "website": "https://www.aclweb.org/",
+    "participation_info": "Annual shared tasks via ACL Anthology / CodaLab.",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "init-008",
+    "name": "Translators Without Borders — Northeast Nigeria Language Initiative",
+    "entity_type": "language_tech_initiative",
+    "description": "Humanitarian language technology deployment supporting Hausa and Kanuri conversational assistants in Northeast Nigeria, referenced in survey.",
+    "website": "https://translatorswithoutborders.org/chatbot-release-northeast-nigeria/",
+    "participation_info": "Humanitarian translation and crisis-response language partnerships.",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  }
+]

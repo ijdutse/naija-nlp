@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NaijaNLP Research Project Idea",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "theme",
+    "level",
+    "target_languages",
+    "research_problem",
+    "motivation_and_significance",
+    "research_questions",
+    "identified_research_gap",
+    "gap_certainty",
+    "potential_methodology",
+    "evaluation_metrics",
+    "expected_contribution",
+    "estimated_difficulty",
+    "indicative_duration",
+    "execution_feasibility",
+    "linked_resources"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^proj-[0-9]{3,}$" },
+    "title": { "type": "string" },
+    "theme": { "type": "string" },
+    "level": {
+      "type": "string",
+      "enum": ["Undergraduate", "MSc", "PhD", "Academic research", "Industry & professional"]
+    },
+    "target_languages": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "gap_certainty": {
+      "type": "string",
+      "enum": ["established_survey_gap", "hypothesis_requiring_investigation"]
+    },
+    "execution_feasibility": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "existing_datasets",
+          "newly_collected_data",
+          "human_annotation",
+          "existing_pretrained_models",
+          "fine_tuning",
+          "api_based_llm_access",
+          "local_computing_resources"
+        ]
+      }
+    }
+  }
+}

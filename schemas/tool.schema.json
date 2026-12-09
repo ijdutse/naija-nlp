@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NaijaNLP Tool, Software, or Model",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "resource_category",
+    "description",
+    "supported_languages",
+    "supported_tasks",
+    "license",
+    "maintenance_status",
+    "source_origin",
+    "verification_status",
+    "last_checked"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^(tool|model)-[0-9]{3,}$" },
+    "name": { "type": "string", "minLength": 2 },
+    "resource_category": {
+      "type": "string",
+      "enum": [
+        "executable_software",
+        "pretrained_model",
+        "api_or_service",
+        "framework",
+        "conceptual_methodology"
+      ]
+    },
+    "description": { "type": "string" },
+    "supported_languages": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "supported_tasks": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "implementation_language": { "type": ["string", "null"] },
+    "repository_url": { "type": ["string", "null"] },
+    "documentation_url": { "type": ["string", "null"] },
+    "license": { "type": "string" },
+    "maintenance_status": { "type": "string" },
+    "verification_status": {
+      "type": "string",
+      "enum": ["verified", "partially_verified", "unverified"]
+    },
+    "last_checked": { "type": "string", "format": "date" }
+  }
+}

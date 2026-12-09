@@ -1,0 +1,37 @@
+name: Submit Dataset or Linguistic Resource
+description: Propose a dataset or linguistic resource for the NaijaNLP catalog.
+labels: ["dataset", "needs-verification"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Dataset / Resource Name
+    validations:
+      required: true
+  - type: dropdown
+    id: availability
+    attributes:
+      label: Availability Tier
+      options:
+        - publicly_downloadable
+        - upon_request_or_unknown
+        - no_longer_accessible
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Hosting / Download URL
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: e.g., CC BY-SA 4.0, MIT, Apache-2.0, Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: metadata
+    attributes:
+      label: Languages, Modalities, Size, Annotation & IAA Details
+    validations:
+      required: true

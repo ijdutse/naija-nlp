@@ -1,0 +1,86 @@
+[
+  {
+    "id": "comm-001",
+    "name": "Masakhane",
+    "entity_type": "research_community",
+    "description": "Grassroots pan-African NLP research community ('We build together') driving collaborative benchmarks including MasakhaNER, MasakhaNEWS, IrokoBench, and AfriWOZ.",
+    "website": "https://www.masakhane.io/",
+    "participation_info": "Open weekly community meetings, Slack/GitHub repositories, and collaborative dataset annotation tracks across African languages.",
+    "related_resources": ["bench-001", "bench-002", "bench-003", "ds-060", "ds-063", "ds-067", "ds-070"],
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "comm-002",
+    "name": "HausaNLP",
+    "entity_type": "research_community",
+    "description": "Nigerian NLP research collective advancing Hausa and Nigerian language datasets, including NaijaSenti and multilingual sentiment/hate-speech resources.",
+    "website": "https://github.com/hausanlp",
+    "participation_info": "Open-source dataset and research collaborations hosted on GitHub (github.com/hausanlp).",
+    "related_resources": ["ds-061", "pub-196"],
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "comm-003",
+    "name": "Niger-Volta LTI (Language Technologies Institute)",
+    "entity_type": "open_source_project",
+    "description": "Open-source initiative developing speech, diacritic restoration (yoruba-adr), and language technology tools for Niger-Volta languages.",
+    "website": "https://github.com/Niger-Volta-LTI",
+    "participation_info": "Public GitHub repositories for Yorùbá automatic diacritic restoration and speech tooling.",
+    "related_resources": ["tool-006", "model-007", "pub-242"],
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "comm-004",
+    "name": "AfriHate Collective",
+    "entity_type": "open_source_project",
+    "description": "Multi-institutional collaborative building offensive content and hate speech benchmarks across 15 African languages including Hausa, Igbo, Yorùbá, and Nigerian Pidgin.",
+    "website": "https://github.com/AfriHate/AfriHate",
+    "participation_info": "Open benchmark repository and SemEval/shared-task community evaluations.",
+    "related_resources": ["ds-074", "pub-195"],
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "comm-005",
+    "name": "NaijaNLP Research Tracker (ijdutse/naija-nlp)",
+    "entity_type": "open_source_project",
+    "description": "Open-source community hub curating papers, datasets, tools, and research directions aligned with the NaijaNLP ACM Computing Surveys study.",
+    "website": "https://github.com/ijdutse/naija-nlp",
+    "participation_info": "Open GitHub contributions via Pull Requests and Issue templates (see CONTRIBUTING.md).",
+    "related_resources": ["pub-315"],
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "comm-006",
+    "name": "University of Huddersfield — NaijaNLP Survey Author Group",
+    "entity_type": "university",
+    "description": "Department of Computer Science research group (Isa Inuwa-Dutse) leading the NaijaNLP systematic review and Hausa corpus curation.",
+    "website": "https://github.com/ijdutse/hausa-corpus",
+    "participation_info": "Academic collaboration and open-source Hausa formal/informal corpus releases.",
+    "related_resources": ["ds-013", "pub-155", "pub-315"],
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "comm-007",
+    "name": "Data Science Nigeria (DSN) / EqualyzAI Contributors",
+    "entity_type": "research_lab",
+    "description": "Nigerian AI research and capacity-building network cited in the survey for Yorùbá, Igbo, and Hausa NER, sentiment, and multilingual evaluations (e.g., Oyewusi et al., 2021; Soronnadi et al., 2024).",
+    "website": null,
+    "participation_info": "Requires verification of current public portal URL.",
+    "related_resources": ["pub-249", "pub-275"],
+    "source_origin": "survey_acm_2026",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  }
+]

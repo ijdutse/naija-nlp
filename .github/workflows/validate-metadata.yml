@@ -1,0 +1,30 @@
+name: Validate NaijaNLP Metadata & Indexes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '0 6 * * 1'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run metadata validation & index generation
+        run: npm run validate
+
+      - name: Typecheck & build web hub
+        run: npm run lint && npm run build

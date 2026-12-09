@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-08",
+  "status": "passed",
+  "errors": [],
+  "warnings_count": 0,
+  "duplicates_detected": [],
+  "malformed_or_placeholder_urls": [
+    {
+      "collection": "tutorials",
+      "id": "tut-003",
+      "field": "url",
+      "url": "https://towardsdatascience.com/fine-tuning-bert-for-text-classification-..."
+    }
+  ],
+  "broken_dataset_links_documented": [
+    {
+      "id": "ds-007",
+      "name": "POS – ( Tukur et al., 2019a )"
+    }
+  ],
+  "verification_breakdown": {
+    "papers": {
+      "verified": 85,
+      "partially_verified": 232,
+      "unverified": 0
+    },
+    "datasets": {
+      "verified": 41,
+      "partially_verified": 39,
+      "unverified": 0
+    }
+  },
+  "missing_field_summary": {
+    "papers": 0,
+    "datasets": 0,
+    "tools": 0,
+    "models": 0,
+    "linguistic-resources": 0,
+    "benchmarks": 0,
+    "communities": 0,
+    "initiatives": 0,
+    "tutorials": 0,
+    "projects": 0
+  }
+}

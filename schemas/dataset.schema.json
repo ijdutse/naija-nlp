@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NaijaNLP Dataset",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "description",
+    "languages",
+    "nlp_tasks",
+    "modalities",
+    "availability",
+    "license",
+    "source_origin",
+    "verification_status",
+    "last_checked"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^ds-[0-9]{3,}$" },
+    "name": { "type": "string", "minLength": 2 },
+    "description": { "type": "string", "minLength": 2 },
+    "languages": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "nlp_tasks": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "modalities": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["text", "audio", "image", "video", "multimodal"] },
+      "minItems": 1
+    },
+    "availability": {
+      "type": "string",
+      "enum": ["publicly_downloadable", "upon_request_or_unknown", "no_longer_accessible"]
+    },
+    "download_url": { "type": ["string", "null"] },
+    "license": { "type": "string" },
+    "source_origin": {
+      "type": "string",
+      "enum": ["survey_acm_2026", "survey_arxiv_v3", "github_repo", "supplementary_verified", "community_submission"]
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["verified", "partially_verified", "unverified"]
+    },
+    "last_checked": { "type": "string", "format": "date" }
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "tut-001",
+    "title": "NLP with Python (NLTK Book)",
+    "category": "Foundational NLP Tutorials",
+    "url": "https://www.nltk.org/book/",
+    "description": "Classic Python-based introduction to tokenization, tagging, parsing, and corpus linguistics.",
+    "target_audience": "Undergraduate & Beginner",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "tut-002",
+    "title": "Hugging Face NLP Course",
+    "category": "Foundational NLP Tutorials",
+    "url": "https://huggingface.co/course/chapter1",
+    "description": "Hands-on guide to fine-tuning Transformer models (such as AfriBERTa or XLM-R) with the Hugging Face ecosystem.",
+    "target_audience": "MSc / PhD / Practitioners",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "tut-003",
+    "title": "Fine-Tuning BERT for Text Classification",
+    "category": "Foundational NLP Tutorials",
+    "url": "https://towardsdatascience.com/fine-tuning-bert-for-text-classification-...",
+    "description": "Step-by-step sequence classification tutorial (listed in tutorials/getting-started.md; note truncated placeholder URL in original repo).",
+    "target_audience": "MSc / Practitioners",
+    "source_origin": "github_repo",
+    "verification_status": "partially_verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "tut-004",
+    "title": "Building a Chatbot with Transformers",
+    "category": "Foundational NLP Tutorials",
+    "url": "https://blog.tensorflow.org/2020/03/chatbot-with-transformers.html",
+    "description": "Tutorial on sequence-to-sequence conversational modeling with Transformers.",
+    "target_audience": "MSc / Practitioners",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "tut-005",
+    "title": "spaCy Industrial-Strength NLP Documentation",
+    "category": "Libraries & Frameworks",
+    "url": "https://spacy.io/",
+    "description": "Documentation and training pipelines for tokenization, POS tagging, and NER.",
+    "target_audience": "All Levels",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "tut-006",
+    "title": "Masakhane African NLP Resources Hub",
+    "category": "African Low-Resource Guides",
+    "url": "https://github.com/dadelani/africanlp-resources",
+    "description": "Curated starter code, training scripts, and datasets for African NER, MT, and classification referenced in survey Table 4.",
+    "target_audience": "All Levels",
+    "source_origin": "survey_acm_2026",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "tut-007",
+    "title": "TextBlob & Matplotlib for Exploratory Text Visualisation",
+    "category": "Visualisation Tools",
+    "url": "https://matplotlib.org/",
+    "description": "Visualisation and exploratory text analysis libraries listed in tutorials/getting-started.md.",
+    "target_audience": "Undergraduate & Beginner",
+    "source_origin": "github_repo",
+    "verification_status": "verified",
+    "last_checked": "2026-12-08"
+  }
+]

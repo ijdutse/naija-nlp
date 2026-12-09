@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sub-001",
+    "submission_type": "dataset",
+    "proposed_title": "Ibibio & Efik Open Parallel Text Seed Corpus (Community Proposal)",
+    "submitted_by": "Community Contribution Template Example",
+    "source_origin": "community_submission",
+    "review_status": "pending_review",
+    "verification_notes": "Awaiting maintainer verification of native-speaker annotation protocol, IAA score, and CC BY-SA 4.0 license before promotion to verified datasets.json.",
+    "submitted_at": "2026-12-08"
+  },
+  {
+    "id": "sub-002",
+    "submission_type": "tool",
+    "proposed_title": "Kanuri & Fulfulde Morphological Tokenizer Prototype",
+    "submitted_by": "Automated Discovery Queue (Requires Human Review)",
+    "source_origin": "automated_discovery_candidate",
+    "review_status": "pending_review",
+    "verification_notes": "Flagged by controlled discovery workflow; policy prohibits auto-promoting unverified AI-discovered resources into the verified catalog without DOI/repo verification.",
+    "submitted_at": "2026-12-08"
+  }
+]

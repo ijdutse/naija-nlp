@@ -1,0 +1,481 @@
+{
+  "generated_at": "2026-12-08",
+  "mappings": [
+    {
+      "project_id": "proj-001",
+      "title": "Unified Diacritic & Tone Restoration Benchmark for User-Generated Igbo and Yorùbá Text",
+      "level": "MSc",
+      "theme": "Foundational NLP",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-242",
+          "pub-243",
+          "pub-123",
+          "pub-061",
+          "pub-271"
+        ],
+        "dataset_ids": [
+          "ds-048",
+          "ds-033",
+          "ds-061",
+          "ds-063"
+        ],
+        "tool_ids": [
+          "tool-006",
+          "tool-005",
+          "tool-008"
+        ],
+        "linguistic_resource_ids": [
+          "ling-011",
+          "ling-005"
+        ],
+        "benchmark_ids": [
+          "bench-002"
+        ],
+        "tutorial_ids": [
+          "tut-002",
+          "tut-006"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-002",
+      "title": "First Open-Access Annotated Text & POS Corpus for Kanuri, Fulfulde, or Tiv",
+      "level": "PhD",
+      "theme": "Foundational NLP",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-315",
+          "pub-031",
+          "pub-238",
+          "pub-063"
+        ],
+        "dataset_ids": [
+          "ds-056",
+          "ds-063",
+          "ds-080"
+        ],
+        "tool_ids": [
+          "tool-008",
+          "tool-009",
+          "tool-015"
+        ],
+        "linguistic_resource_ids": [],
+        "benchmark_ids": [
+          "bench-002"
+        ],
+        "tutorial_ids": [
+          "tut-002",
+          "tut-006"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-003",
+      "title": "Computational Parsing & Normalization of Vigesimal and Subtractive Nigerian Numerals",
+      "level": "Undergraduate",
+      "theme": "Foundational NLP",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-275",
+          "pub-046",
+          "pub-264",
+          "pub-200"
+        ],
+        "dataset_ids": [],
+        "tool_ids": [
+          "tool-015"
+        ],
+        "linguistic_resource_ids": [
+          "ling-014"
+        ],
+        "benchmark_ids": [],
+        "tutorial_ids": [
+          "tut-001",
+          "tut-005"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-004",
+      "title": "Parameter-Efficient Adaptation of Open-Weight Multilingual LLMs for Nigerian Reading Comprehension",
+      "level": "MSc",
+      "theme": "Multilingual AI and LLMs",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-034",
+          "pub-070",
+          "pub-217",
+          "pub-222"
+        ],
+        "dataset_ids": [
+          "ds-064",
+          "ds-070"
+        ],
+        "tool_ids": [
+          "tool-008",
+          "tool-015"
+        ],
+        "linguistic_resource_ids": [],
+        "benchmark_ids": [
+          "bench-001",
+          "bench-004",
+          "bench-007"
+        ],
+        "tutorial_ids": [
+          "tut-002",
+          "tut-006"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-005",
+      "title": "Indigenous Nigerian Tokenization & Vocabulary Efficiency Study for Pretrained LLMs",
+      "level": "PhD",
+      "theme": "Multilingual AI and LLMs",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-315",
+          "pub-217",
+          "pub-060",
+          "pub-236"
+        ],
+        "dataset_ids": [
+          "ds-048",
+          "ds-013",
+          "ds-067"
+        ],
+        "tool_ids": [
+          "tool-008",
+          "tool-015"
+        ],
+        "linguistic_resource_ids": [
+          "ling-005",
+          "ling-015"
+        ],
+        "benchmark_ids": [
+          "bench-003",
+          "bench-007"
+        ],
+        "tutorial_ids": [
+          "tut-002"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-006",
+      "title": "Code-Switched Nigerian Speech Recognition (Hausa/Yorùbá/Igbo + English/Pidgin)",
+      "level": "MSc",
+      "theme": "Speech recognition and synthesis",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-047",
+          "pub-112",
+          "pub-013",
+          "pub-016",
+          "pub-147"
+        ],
+        "dataset_ids": [
+          "ds-035",
+          "ds-038",
+          "ds-057",
+          "ds-008",
+          "ds-037"
+        ],
+        "tool_ids": [
+          "tool-007"
+        ],
+        "linguistic_resource_ids": [
+          "ling-008",
+          "ling-009",
+          "ling-010"
+        ],
+        "benchmark_ids": [],
+        "tutorial_ids": [
+          "tut-002",
+          "tut-006"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-007",
+      "title": "Direct Nigerian-to-Nigerian Neural Machine Translation Without English Pivoting",
+      "level": "MSc",
+      "theme": "Machine translation",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-131",
+          "pub-279",
+          "pub-010",
+          "pub-056",
+          "pub-054"
+        ],
+        "dataset_ids": [
+          "ds-076",
+          "ds-009",
+          "ds-058",
+          "ds-041"
+        ],
+        "tool_ids": [
+          "tool-011",
+          "tool-012"
+        ],
+        "linguistic_resource_ids": [
+          "ling-015"
+        ],
+        "benchmark_ids": [
+          "bench-005"
+        ],
+        "tutorial_ids": [
+          "tut-002",
+          "tut-006"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-008",
+      "title": "Measuring LLM-Induced Orthographic Drift and Tone Simplification in Nigerian Languages",
+      "level": "PhD",
+      "theme": "Generative AI and linguistic change",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-315",
+          "pub-295",
+          "pub-059",
+          "pub-223"
+        ],
+        "dataset_ids": [
+          "ds-048",
+          "ds-013",
+          "ds-016"
+        ],
+        "tool_ids": [
+          "tool-012",
+          "tool-015"
+        ],
+        "linguistic_resource_ids": [
+          "ling-011",
+          "ling-015"
+        ],
+        "benchmark_ids": [
+          "bench-007"
+        ],
+        "tutorial_ids": [
+          "tut-001",
+          "tut-007"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-009",
+      "title": "Culturally Grounded Hate Speech, Sexism & Threat Detection Across Nigerian Social Platforms",
+      "level": "MSc",
+      "theme": "AI safety and trustworthy AI",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-195",
+          "pub-285",
+          "pub-299",
+          "pub-198",
+          "pub-313",
+          "pub-006"
+        ],
+        "dataset_ids": [
+          "ds-074",
+          "ds-078",
+          "ds-015",
+          "ds-017"
+        ],
+        "tool_ids": [
+          "tool-008",
+          "tool-015"
+        ],
+        "linguistic_resource_ids": [],
+        "benchmark_ids": [],
+        "tutorial_ids": [
+          "tut-002",
+          "tut-003"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-010",
+      "title": "Cross-Dialect Generalization of Yorùbá and Igbo NLP Beyond Standard Orthography",
+      "level": "Academic research",
+      "theme": "Cultural and dialectal representation",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-047",
+          "pub-202",
+          "pub-315",
+          "pub-232"
+        ],
+        "dataset_ids": [
+          "ds-035",
+          "ds-028"
+        ],
+        "tool_ids": [
+          "tool-011"
+        ],
+        "linguistic_resource_ids": [
+          "ling-008",
+          "ling-007"
+        ],
+        "benchmark_ids": [],
+        "tutorial_ids": [
+          "tut-006"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-011",
+      "title": "Antenatal & Maternal Health Speech-to-Text and Conversational Triage in Yorùbá, Hausa & Pidgin",
+      "level": "Industry & professional",
+      "theme": "Healthcare and domain-specific NLP",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-049",
+          "pub-041",
+          "pub-141"
+        ],
+        "dataset_ids": [
+          "ds-054",
+          "ds-060",
+          "ds-059"
+        ],
+        "tool_ids": [
+          "tool-007",
+          "tool-015"
+        ],
+        "linguistic_resource_ids": [],
+        "benchmark_ids": [],
+        "tutorial_ids": [
+          "tut-004",
+          "tut-006"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-012",
+      "title": "Digital Archiving & Semantic Indexing of Yorùbá Proverbs (Òwe) and Oral Folktales",
+      "level": "Undergraduate",
+      "theme": "Language preservation",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-013",
+          "pub-035",
+          "pub-232",
+          "pub-256"
+        ],
+        "dataset_ids": [
+          "ds-038",
+          "ds-042"
+        ],
+        "tool_ids": [
+          "tool-008",
+          "tool-015"
+        ],
+        "linguistic_resource_ids": [
+          "ling-009",
+          "ling-016"
+        ],
+        "benchmark_ids": [],
+        "tutorial_ids": [
+          "tut-001",
+          "tut-002"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-013",
+      "title": "Iterative Computer-Assisted Language Learning (CALL) Tools with Automated Tone Feedback",
+      "level": "Undergraduate",
+      "theme": "Educational applications",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-005",
+          "pub-242",
+          "pub-072",
+          "pub-147"
+        ],
+        "dataset_ids": [
+          "ds-037",
+          "ds-051"
+        ],
+        "tool_ids": [
+          "tool-006",
+          "tool-003"
+        ],
+        "linguistic_resource_ids": [
+          "ling-010",
+          "ling-011"
+        ],
+        "benchmark_ids": [],
+        "tutorial_ids": [
+          "tut-001",
+          "tut-002"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-014",
+      "title": "Dataset Quality Auditing, Datasheets & Sovereign Licensing Standards for NaijaNLP",
+      "level": "Academic research",
+      "theme": "AI governance and responsible language technologies",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-315",
+          "pub-010",
+          "pub-196",
+          "pub-031"
+        ],
+        "dataset_ids": [
+          "ds-061",
+          "ds-063",
+          "ds-076"
+        ],
+        "tool_ids": [],
+        "linguistic_resource_ids": [],
+        "benchmark_ids": [
+          "bench-002",
+          "bench-005"
+        ],
+        "tutorial_ids": [
+          "tut-006"
+        ]
+      }
+    },
+    {
+      "project_id": "proj-015",
+      "title": "Abbreviation, Slang & Noise Normalization for Hausa and Nigerian Pidgin Social Media",
+      "level": "Industry & professional",
+      "theme": "Foundational NLP",
+      "linked_resources": {
+        "paper_ids": [
+          "pub-295",
+          "pub-006",
+          "pub-155",
+          "pub-224"
+        ],
+        "dataset_ids": [
+          "ds-016",
+          "ds-013",
+          "ds-061"
+        ],
+        "tool_ids": [
+          "tool-012",
+          "tool-008"
+        ],
+        "linguistic_resource_ids": [
+          "ling-015",
+          "ling-018"
+        ],
+        "benchmark_ids": [],
+        "tutorial_ids": [
+          "tut-002",
+          "tut-003"
+        ]
+      }
+    }
+  ]
+}

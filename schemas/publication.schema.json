@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NaijaNLP Research Publication",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "authors",
+    "year_label",
+    "venue",
+    "publication_type",
+    "languages",
+    "nlp_tasks",
+    "research_themes",
+    "introduces_new_resource",
+    "included_in_survey",
+    "source_origin",
+    "verification_status",
+    "last_checked"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^pub-[0-9]{3,}$" },
+    "title": { "type": "string", "minLength": 2 },
+    "authors": { "type": "string", "minLength": 1 },
+    "year": { "type": ["integer", "null"] },
+    "year_label": { "type": "string" },
+    "venue": { "type": "string" },
+    "publication_type": {
+      "type": "string",
+      "enum": [
+        "journal_article",
+        "conference_paper",
+        "workshop_paper",
+        "preprint",
+        "book_or_chapter",
+        "thesis",
+        "technical_report_or_web",
+        "conference_or_journal"
+      ]
+    },
+    "doi": { "type": ["string", "null"] },
+    "publisher_url": { "type": ["string", "null"] },
+    "open_access_url": { "type": ["string", "null"] },
+    "abstract": { "type": ["string", "null"] },
+    "languages": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "nlp_tasks": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "research_themes": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "introduces_new_resource": { "type": "boolean" },
+    "included_in_survey": { "type": "boolean" },
+    "source_origin": {
+      "type": "string",
+      "enum": ["survey_acm_2026", "survey_arxiv_v3", "github_repo", "supplementary_verified", "community_submission"]
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["verified", "partially_verified", "unverified"]
+    },
+    "last_checked": { "type": "string", "format": "date" }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-08",
+  "counts": {
+    "publications": 317,
+    "survey_publications": 315,
+    "datasets": 80,
+    "publicly_downloadable_datasets": 41,
+    "tools": 15,
+    "models": 7,
+    "linguistic_resources": 18,
+    "benchmarks": 8,
+    "communities": 7,
+    "initiatives": 8,
+    "tutorials": 7,
+    "research_projects": 15,
+    "pending_review_submissions": 2
+  },
+  "collections": {
+    "papers": "papers/papers.json",
+    "datasets": "datasets/datasets.json",
+    "tools": "tools/tools.json",
+    "models": "models/models.json",
+    "linguistic_resources": "linguistic-resources/linguistic-resources.json",
+    "benchmarks": "benchmarks/benchmarks.json",
+    "communities": "communities/communities.json",
+    "initiatives": "initiatives/initiatives.json",
+    "tutorials": "tutorials/tutorials.json",
+    "projects": "projects/projects.json"
+  }
+}

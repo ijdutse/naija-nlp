@@ -1,138 +1,59 @@
-# NaijaNLP: A Review of Nigerian Low-Resource Languages Tracker 
+# NaijaNLP: Nigerian Low-Resource Languages Research & Resources Hub
 
-![GitHub Stars](https://img.shields.io/github/stars/ijdutse/naija-nlp?style=social)
-![License](https://img.shields.io/badge/license-MIT-blue)
-![Last Commit](https://img.shields.io/github/last-commit/ijdutse/naija-nlp)
+[![Validate Metadata](https://github.com/ijdutse/naija-nlp/actions/workflows/validate-metadata.yml/badge.svg)](https://github.com/ijdutse/naija-nlp/actions/workflows/validate-metadata.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE.md)
 
+A structured, searchable, and community-driven research hub for Natural Language Processing (NLP) in Nigerian low-resource languages, grounded in the survey paper:
 
-A curated list of research papers, resources (datasets, tools, etc), and updates in Natural Language Processing (NLP) and related fields for low-resource languages with focus on Nigerian languages (NaijaNLP). The paper is accessible [here](https://arxiv.org/pdf/2502.19784). 
-
----
-
-## 🌟 Featured
-- **AfricanNLP Workshop Announced**
-  Theme: Multilingual and Multicultural-aware LLMs  
-  🔗 [Learn More](https://sites.google.com/view/africanlp2025/homep)
-
-- **New Resources**  
-  Some new resources including datasets and NLP tools will be provided here.  
-  🔗 [Read More Here](/updates/latest-updates.md)
-
+- **ACM Computing Surveys (Final Published Version)**: [*NaijaNLP: A Survey of Nigerian Low-Resource Languages*](https://dl.acm.org/doi/10.1145/3872745) (DOI: `10.1145/3872745`, Isa Inuwa-Dutse, published online December 1, 2026)
+- **Open-Access Preprint (v3)**: [`arXiv:2502.19784`](https://arxiv.org/pdf/2502.19784) (revised September 24, 2026)
 
 ---
 
-## Table of Contents
-- [Research Papers](#-curated-list-of-lr-nlp-research-papers)
-- [Datasets](#-relevant-datasets-for-lr-nlp-projects)
-- [Tools](#-tools-and-resources-for-practical-implementation)
-- [Tutorials](#-tutorials)
-- [Updates](#-regular-updates-with-the-latest-advancements)
+## Verified Catalog Snapshot
+
+- **317 Research Publications**: All 314 bibliographic references from ACM Computing Surveys `10.1145/3872745` plus foundational repository entries.
+- **80 Datasets & Corpora**: Extracted across survey Tables 1–5 (with Table 6 Annotation, Validation, IAA, and Accessibility ratings) and repository sources (`41` publicly downloadable, `39` upon request/unknown, `1` broken link documented).
+- **15 Tools, Software & Methodologies** and **7 Pretrained Models** (AfriBERTa, MasakhaNER XLM-R, NLLB-200, M2M-100, Yorùbá ADR, OkwuGbé, YorubaTwi-Embedding).
+- **18 Linguistic Resources**: Dictionaries, WordNets, sentiment lexicons, grammars, numeral converters, dialectal & proverb recordings.
+- **15 Research Project Ideas**: Literature-grounded Undergraduate, MSc, PhD, Academic, and Industry proposals mapped directly to datasets, tools, and benchmarks.
+- **15 Communities & Initiatives**: Masakhane, HausaNLP, Niger-Volta LTI, AfriHate, Alt-i, AI4D Collaborative, AI4D African Languages Lab, Lacuna Fund, SADiLaR, AfricaNLP Workshops, and SemEval.
 
 ---
 
-## 📂 Explore Categories
+## Repository Architecture
 
-<details>
-<summary>📑 Curated List of NaijaNLP Research Papers</summary>
-
-### Some Research Papers on Nigerian Languages
-1. **[Development of a diacritic-aware large vocabulary automatic speech recognition for Hausa language](https://link.springer.com/article/10.1007/s10772-024-10111-x)**  
-
-2. **[Hausamt v1. 0: Towards english-hausa neural machine translation](https://arxiv.org/pdf/2006.05014)**  
-
-3. **[Development of a general purpose sentiment lexicon for Igbo language](https://arxiv.org/pdf/2004.14176)**  
-
-[View All Papers](/papers/research-papers.md)
-
-</details>
-
-<details>
-<summary>📊 Relevant Datasets for NaijaNLP Projects</summary>
-
-### Datasets for Nigerian Languages
-1. **[Naijasenti: A nigerian twitter sentiment corpus for multilingual sentiment analysis](https://arxiv.org/pdf/2201.08277)**  
-   - Description: Contributed a multilingual data for sentiment analysis
-
-2. **[Igbosum1500-introducing the igbo text summarization dataset](https://openreview.net/pdf?id=rMUccG4LZq)**  
-
-3. **[YorCALL: Improving and Sustaining Yoruba Language through a Practical Iterative Learning Approach.](https://ceur-ws.org/Vol-1755/1-5.pdf)**  
-
-
-
-[View All Datasets](/datasets/multilingual-datasets.md)
-</details>
-
-<details>
-<summary>🛠️ Tools and Resources for Practical Implementation</summary>
-
-### Tools for Nigerian Languages
-1. **In Progress**  
-   - .....  
-   - ........
-
-
-[View All Tools](/tools/nlp-tools.md)
-</details>
-
-
-<details>
-<summary>🎓 Tutorials</summary>
-
-### Relevant Tutorials for NLP 
-1. **In Progress**  
-   - Description:   
-   - Link to Tutorial: 
-
-
-[View All Tutorials](/tutorials/getting-started.md)
-</details>
-
-<details>
-<summary>🔄 Regular Updates with the Latest Advancements</summary>
-
-### Latest Updates
-1.  **AI for Development Funders Collaborative AI4D**  
-   - Description: Uniting with local partners to combat inequality through inclusive, responsible AI made by and for communities in the Global South.  
-   - [Read More](https://www.ai4d-collaborative.org/)
-     
-2.  **Language Development**  
-   - Project: AI4D African Languages Lab.  
-   - [Read More](https://idrc-crdi.ca/en/what-we-do/projects-we-support/project/ai4d-african-languages-lab#:~:text=Specifically%2C%20the%20language%20lab%20seeks,training%20and%20mentorship%20programs%3B%20and)
-
-3.....
-
-[View All Updates](/updates/latest-updates.md)
-</details>
+```text
+├── papers/                 # Structured publications catalog (papers.json) + research-papers.md
+├── datasets/               # Curated datasets with quality indicators (datasets.json)
+├── tools/                  # Executable software, frameworks, APIs, and methodologies (tools.json)
+├── models/                 # Pretrained models registry (models.json)
+├── linguistic-resources/   # Dictionaries, lexicons, grammars, dialects, orthography (linguistic-resources.json)
+├── benchmarks/             # Evaluation suites (benchmarks.json)
+├── projects/               # Research Ideas & Project Explorer (projects.json)
+├── tutorials/              # Learning guides and starter codebases (tutorials.json)
+├── communities/            # Research labs and communities (communities.json)
+├── initiatives/            # Workshops, funding collaboratives, and programs (initiatives.json)
+├── metadata/               # Master, category, language, theme indexes, QA report & submission queue
+├── schemas/                # JSON Schema definitions for automated validation
+├── documentation/          # Architecture, QA provenance rules, and roadmap
+└── scripts/                # Automated validator and index generator (validate_repo.mjs)
+```
 
 ---
 
-## 📊 Statistics
-- **Research Papers**: 70+  
-- **Datasets**: 20+  
-- **Tools**: 15+  
-- **Tutorials**: 10+
+## Running Locally & Validating Contributions
 
----
+```bash
+npm install
+npm run validate   # Checks duplicates, missing fields, URLs, and rebuilds metadata/ indexes
+npm run dev        # Launches the NaijaNLP Research Hub web interface on http://0.0.0.0:3000
+```
 
-## 🚀 Get Involved
-- Please read our 🤝 [Community-driven contributions and guidelines](CONTRIBUTING.md) to add new resources or suggest improvements.
-- 🌐 [Join the Community](https://example.com/community)
-
-
----
-
-## 👥 Contributors
-List of contributors:
-- In Progress
-
-<!-- Repeat for other categories 
----
-## 💬 Feedback
-Have suggestions or found an issue?  
-🔗 [Open an Issue](https://github.com/ijdutse/naija-nlp/issues)
--->
+See [CONTRIBUTING.md](CONTRIBUTING.md), [documentation/ARCHITECTURE.md](documentation/ARCHITECTURE.md), and [documentation/VALIDATION_AND_QA.md](documentation/VALIDATION_AND_QA.md) for contribution workflows and verification standards.
 
 ---
 
 ## License
-This project is licensed under the MIT License. See [LICENSE](LICENSE.md) for details.
+
+Licensed under the [MIT License](LICENSE.md) — Copyright (c) 2025 Isa Inuwa-Dutse.
